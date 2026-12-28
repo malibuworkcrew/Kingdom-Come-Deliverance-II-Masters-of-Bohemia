@@ -1,0 +1,602 @@
+<Table>
+<Row><Cell>perk_mob_m_32_name</Cell><Cell>Roads of Bohemia</Cell><Cell>Roads of Bohemia</Cell></Row>
+<Row><Cell>perk_mob_m_32_desc</Cell><Cell>During fast travel you see 10% further and have a 5% better chance to react to encounters.</Cell><Cell>During fast travel you see 10% further and have a 5% better chance to react to encounters.</Cell></Row>
+<Row><Cell>perk_mob_m_32_lore_desc</Cell><Cell>On a familiar road, even a missing crow can tell you something.</Cell><Cell>On a familiar road, even a missing crow can tell you something.</Cell></Row>
+<Row><Cell>perk_mob_m_34_name</Cell><Cell>The Smith's Inheritance</Cell><Cell>The Smith's Inheritance</Cell></Row>
+<Row><Cell>perk_mob_m_34_desc</Cell><Cell>Your weapons and equipment wear out 5% more slowly.</Cell><Cell>Your weapons and equipment wear out 5% more slowly.</Cell></Row>
+<Row><Cell>perk_mob_m_34_lore_desc</Cell><Cell>Your father could tell from a nick in the edge how a blade had been used.</Cell><Cell>Your father could tell from a nick in the edge how a blade had been used.</Cell></Row>
+<Row><Cell>perk_mob_m_36_name</Cell><Cell>A Welcome at the Gate</Cell><Cell>A Welcome at the Gate</Cell></Row>
+<Row><Cell>perk_mob_m_36_desc</Cell><Cell>You gain +1 Charisma in and around towns and villages.</Cell><Cell>You gain +1 Charisma in and around towns and villages.</Cell></Row>
+<Row><Cell>perk_mob_m_36_lore_desc</Cell><Cell>It's a fine thing to hear your name called from a gatehouse.</Cell><Cell>It's a fine thing to hear your name called from a gatehouse.</Cell></Row>
+<Row><Cell>perk_mob_m_38_name</Cell><Cell>The Long Vigil</Cell><Cell>The Long Vigil</Cell></Row>
+<Row><Cell>perk_mob_m_38_desc</Cell><Cell>At night, you lose Energy 12% more slowly and make 6% less noise.</Cell><Cell>At night, you lose Energy 12% more slowly and make 6% less noise.</Cell></Row>
+<Row><Cell>perk_mob_m_38_lore_desc</Cell><Cell>By the third watch, you can hear the tallow running down a candle.</Cell><Cell>By the third watch, you can hear the tallow running down a candle.</Cell></Row>
+<Row><Cell>perk_mob_m_40_name</Cell><Cell>The Price of Peace</Cell><Cell>The Price of Peace</Cell></Row>
+<Row><Cell>perk_mob_m_40_desc</Cell><Cell>You earn 10% more reputation. Kill someone and you lose this bonus for 12 in-game hours.</Cell><Cell>You earn 10% more reputation. Kill someone and you lose this bonus for 12 in-game hours.</Cell></Row>
+<Row><Cell>perk_mob_m_40_lore_desc</Cell><Cell>Folk remember the man who found a way to let both sons come home.</Cell><Cell>Folk remember the man who found a way to let both sons come home.</Cell></Row>
+<Row><Cell>perk_mob_m_42_name</Cell><Cell>A Lord's Schooling</Cell><Cell>A Lord's Schooling</Cell></Row>
+<Row><Cell>perk_mob_m_42_desc</Cell><Cell>You earn 20% more experience from skill checks.</Cell><Cell>You earn 20% more experience from skill checks.</Cell></Row>
+<Row><Cell>perk_mob_m_42_lore_desc</Cell><Cell>You learned as much from the pauses at a lord's table as from the speeches.</Cell><Cell>You learned as much from the pauses at a lord's table as from the speeches.</Cell></Row>
+<Row><Cell>perk_mob_m_44_name</Cell><Cell>The Hound's Watch</Cell><Cell>The Hound's Watch</Cell></Row>
+<Row><Cell>perk_mob_m_44_desc</Cell><Cell>When an obedient Mutt travels with you, gain +2 Vision and recover Stamina 3% faster.</Cell><Cell>When an obedient Mutt travels with you, gain +2 Vision and recover Stamina 3% faster.</Cell></Row>
+<Row><Cell>perk_mob_m_44_lore_desc</Cell><Cell>You rest a little easier when a second pair of ears is on duty.</Cell><Cell>You rest a little easier when a second pair of ears is on duty.</Cell></Row>
+<Row><Cell>perk_mob_m_46_name</Cell><Cell>No Room to Yield</Cell><Cell>No Room to Yield</Cell></Row>
+<Row><Cell>perk_mob_m_46_desc</Cell><Cell>When outnumbered, you gain up to 10% weapon defence as more foes join the fight.</Cell><Cell>When outnumbered, you gain up to 10% weapon defence as more foes join the fight.</Cell></Row>
+<Row><Cell>perk_mob_m_46_lore_desc</Cell><Cell>Give ground at the right angle and your foes will get in one another's way.</Cell><Cell>Give ground at the right angle and your foes will get in one another's way.</Cell></Row>
+<Row><Cell>perk_mob_m_48_name</Cell><Cell>A Knight's Bearing</Cell><Cell>A Knight's Bearing</Cell></Row>
+<Row><Cell>perk_mob_m_48_desc</Cell><Cell>When your Charisma is above 20, you gain 4 Armour.</Cell><Cell>When your Charisma is above 20, you gain 4 Armour.</Cell></Row>
+<Row><Cell>perk_mob_m_48_lore_desc</Cell><Cell>Stand as if the whole court were watching, even on a lonely track.</Cell><Cell>Stand as if the whole court were watching, even on a lonely track.</Cell></Row>
+<Row><Cell>perk_mob_m_50_name</Cell><Cell>The Son of Skalitz</Cell><Cell>The Son of Skalitz</Cell></Row>
+<Row><Cell>perk_mob_m_50_desc</Cell><Cell>You gain +1 on skill checks and earn 5% more reputation.</Cell><Cell>You gain +1 on skill checks and earn 5% more reputation.</Cell></Row>
+<Row><Cell>perk_mob_m_50_lore_desc</Cell><Cell>You carry a little of your old town into every place that learns your name.</Cell><Cell>You carry a little of your old town into every place that learns your name.</Cell></Row>
+<Row><Cell>perk_mob_a0_32_name</Cell><Cell>Porter's Shoulders</Cell><Cell>Porter's Shoulders</Cell></Row>
+<Row><Cell>perk_mob_a0_32_desc</Cell><Cell>You can carry 15 more pounds.</Cell><Cell>You can carry 15 more pounds.</Cell></Row>
+<Row><Cell>perk_mob_a0_32_lore_desc</Cell><Cell>You learned the trick of settling a sack of charcoal just so across your shoulders.</Cell><Cell>You learned the trick of settling a sack of charcoal just so across your shoulders.</Cell></Row>
+<Row><Cell>perk_mob_a0_34_name</Cell><Cell>Hold the Draw</Cell><Cell>Hold the Draw</Cell></Row>
+<Row><Cell>perk_mob_a0_34_desc</Cell><Cell>While standing still, aiming a ranged weapon drains 10% less Stamina.</Cell><Cell>While standing still, aiming a ranged weapon drains 10% less Stamina.</Cell></Row>
+<Row><Cell>perk_mob_a0_34_lore_desc</Cell><Cell>Let the bird choose when to leave the branch. You can wait.</Cell><Cell>Let the bird choose when to leave the branch. You can wait.</Cell></Row>
+<Row><Cell>perk_mob_a0_36_name</Cell><Cell>Oak and Iron</Cell><Cell>Oak and Iron</Cell></Row>
+<Row><Cell>perk_mob_a0_36_desc</Cell><Cell>When you fight one-handed without a shield, your weapon takes 12% less wear from blocking.</Cell><Cell>When you fight one-handed without a shield, your weapon takes 12% less wear from blocking.</Cell></Row>
+<Row><Cell>perk_mob_a0_36_lore_desc</Cell><Cell>Give a little at the elbow and even a stout blow will glance away.</Cell><Cell>Give a little at the elbow and even a stout blow will glance away.</Cell></Row>
+<Row><Cell>perk_mob_a0_38_name</Cell><Cell>Ribs and Elbows</Cell><Cell>Ribs and Elbows</Cell></Row>
+<Row><Cell>perk_mob_a0_38_desc</Cell><Cell>Your blows in a clinch deal 6% more damage.</Cell><Cell>Your blows in a clinch deal 6% more damage.</Cell></Row>
+<Row><Cell>perk_mob_a0_38_lore_desc</Cell><Cell>An elbow needs less room than a sword.</Cell><Cell>An elbow needs less room than a sword.</Cell></Row>
+<Row><Cell>perk_mob_a0_40_name</Cell><Cell>A Seat of Stone</Cell><Cell>A Seat of Stone</Cell></Row>
+<Row><Cell>perk_mob_a0_40_desc</Cell><Cell>Enemies are 10% less likely to unseat you.</Cell><Cell>Enemies are 10% less likely to unseat you.</Cell></Row>
+<Row><Cell>perk_mob_a0_40_lore_desc</Cell><Cell>You could ride a church bell through the ringing of matins.</Cell><Cell>You could ride a church bell through the ringing of matins.</Cell></Row>
+<Row><Cell>perk_mob_a0_42_name</Cell><Cell>The Miller's Grip</Cell><Cell>The Miller's Grip</Cell></Row>
+<Row><Cell>perk_mob_a0_42_desc</Cell><Cell>You find it easier to knock someone out or kill them from stealth.</Cell><Cell>You find it easier to knock someone out or kill them from stealth.</Cell></Row>
+<Row><Cell>perk_mob_a0_42_lore_desc</Cell><Cell>You've seen what a miller can do with one hand round the neck of a sack.</Cell><Cell>You've seen what a miller can do with one hand round the neck of a sack.</Cell></Row>
+<Row><Cell>perk_mob_a0_44_name</Cell><Cell>A Shirt of Mail</Cell><Cell>A Shirt of Mail</Cell></Row>
+<Row><Cell>perk_mob_a0_44_desc</Cell><Cell>For movement and sprinting, your worn armour counts as 10 pounds lighter.</Cell><Cell>For movement and sprinting, your worn armour counts as 10 pounds lighter.</Cell></Row>
+<Row><Cell>perk_mob_a0_44_lore_desc</Cell><Cell>After so many miles in harness, linen feels indecently light.</Cell><Cell>After so many miles in harness, linen feels indecently light.</Cell></Row>
+<Row><Cell>perk_mob_a0_46_name</Cell><Cell>A Hand Like a Ham</Cell><Cell>A Hand Like a Ham</Cell></Row>
+<Row><Cell>perk_mob_a0_46_desc</Cell><Cell>You gain +1 to Presence and Intimidation in dialogue.</Cell><Cell>You gain +1 to Presence and Intimidation in dialogue.</Cell></Row>
+<Row><Cell>perk_mob_a0_46_lore_desc</Cell><Cell>Some arguments end the moment you offer to shake hands.</Cell><Cell>Some arguments end the moment you offer to shake hands.</Cell></Row>
+<Row><Cell>perk_mob_a0_48_name</Cell><Cell>Brace the Gate</Cell><Cell>Brace the Gate</Cell></Row>
+<Row><Cell>perk_mob_a0_48_desc</Cell><Cell>When you are outnumbered, blocks cost up to 10% less Stamina.</Cell><Cell>When you are outnumbered, blocks cost up to 10% less Stamina.</Cell></Row>
+<Row><Cell>perk_mob_a0_48_lore_desc</Cell><Cell>When three men press upon the gate, put your whole back to the bar.</Cell><Cell>When three men press upon the gate, put your whole back to the bar.</Cell></Row>
+<Row><Cell>perk_mob_a0_50_name</Cell><Cell>Samson's Last Pillar</Cell><Cell>Samson's Last Pillar</Cell></Row>
+<Row><Cell>perk_mob_a0_50_desc</Cell><Cell>You recover Stamina while holding a fully charged attack. Charged blows deal 4% more damage.</Cell><Cell>You recover Stamina while holding a fully charged attack. Charged blows deal 4% more damage.</Cell></Row>
+<Row><Cell>perk_mob_a0_50_lore_desc</Cell><Cell>Even in chains, Samson found the strength to bring a house down.</Cell><Cell>Even in chains, Samson found the strength to bring a house down.</Cell></Row>
+<Row><Cell>perk_mob_a1_32_name</Cell><Cell>The Bell Ringer's Fall</Cell><Cell>The Bell Ringer's Fall</Cell></Row>
+<Row><Cell>perk_mob_a1_32_desc</Cell><Cell>You take 15% less damage from falls.</Cell><Cell>You take 15% less damage from falls.</Cell></Row>
+<Row><Cell>perk_mob_a1_32_lore_desc</Cell><Cell>The ground comes up quickly. Let your knees be quicker.</Cell><Cell>The ground comes up quickly. Let your knees be quicker.</Cell></Row>
+<Row><Cell>perk_mob_a1_34_name</Cell><Cell>A Cat in the Loft</Cell><Cell>A Cat in the Loft</Cell></Row>
+<Row><Cell>perk_mob_a1_34_desc</Cell><Cell>You make 12% less noise when sneaking indoors.</Cell><Cell>You make 12% less noise when sneaking indoors.</Cell></Row>
+<Row><Cell>perk_mob_a1_34_lore_desc</Cell><Cell>Every old house has one honest stair that tells the master everything.</Cell><Cell>Every old house has one honest stair that tells the master everything.</Cell></Row>
+<Row><Cell>perk_mob_a1_36_name</Cell><Cell>Slip the Noose</Cell><Cell>Slip the Noose</Cell></Row>
+<Row><Cell>perk_mob_a1_36_desc</Cell><Cell>Dodging costs 8% less Stamina.</Cell><Cell>Dodging costs 8% less Stamina.</Cell></Row>
+<Row><Cell>perk_mob_a1_36_lore_desc</Cell><Cell>By the time the knot draws tight, you're a pace to one side.</Cell><Cell>By the time the knot draws tight, you're a pace to one side.</Cell></Row>
+<Row><Cell>perk_mob_a1_38_name</Cell><Cell>Purse Strings</Cell><Cell>Purse Strings</Cell></Row>
+<Row><Cell>perk_mob_a1_38_desc</Cell><Cell>You collect time 8% faster when pickpocketing.</Cell><Cell>You collect time 8% faster when pickpocketing.</Cell></Row>
+<Row><Cell>perk_mob_a1_38_lore_desc</Cell><Cell>You can tell silk from hemp with the backs of your fingers.</Cell><Cell>You can tell silk from hemp with the backs of your fingers.</Cell></Row>
+<Row><Cell>perk_mob_a1_40_name</Cell><Cell>A Twist of the Wrist</Cell><Cell>A Twist of the Wrist</Cell></Row>
+<Row><Cell>perk_mob_a1_40_desc</Cell><Cell>Your weapon's defence rises by 8% when you fight one-handed with only a torch or nothing in your other hand.</Cell><Cell>Your weapon's defence rises by 8% when you fight one-handed with only a torch or nothing in your other hand.</Cell></Row>
+<Row><Cell>perk_mob_a1_40_lore_desc</Cell><Cell>Turn the blade a hair and let the other fellow do the work.</Cell><Cell>Turn the blade a hair and let the other fellow do the work.</Cell></Row>
+<Row><Cell>perk_mob_a1_42_name</Cell><Cell>The Hare's Turn</Cell><Cell>The Hare's Turn</Cell></Row>
+<Row><Cell>perk_mob_a1_42_desc</Cell><Cell>You move 7% faster when sneaking outdoors.</Cell><Cell>You move 7% faster when sneaking outdoors.</Cell></Row>
+<Row><Cell>perk_mob_a1_42_lore_desc</Cell><Cell>You've learnt a thing or two from hares that got away.</Cell><Cell>You've learnt a thing or two from hares that got away.</Cell></Row>
+<Row><Cell>perk_mob_a1_44_name</Cell><Cell>False Measure</Cell><Cell>False Measure</Cell></Row>
+<Row><Cell>perk_mob_a1_44_desc</Cell><Cell>With a one-handed weapon and no shield, your feints are harder to read.</Cell><Cell>With a one-handed weapon and no shield, your feints are harder to read.</Cell></Row>
+<Row><Cell>perk_mob_a1_44_lore_desc</Cell><Cell>Offer him your shoulder and see where his eyes go.</Cell><Cell>Offer him your shoulder and see where his eyes go.</Cell></Row>
+<Row><Cell>perk_mob_a1_46_name</Cell><Cell>Thread the Needle</Cell><Cell>Thread the Needle</Cell></Row>
+<Row><Cell>perk_mob_a1_46_desc</Cell><Cell>While crouching, you make 12% less noise with a lockpick.</Cell><Cell>While crouching, you make 12% less noise with a lockpick.</Cell></Row>
+<Row><Cell>perk_mob_a1_46_lore_desc</Cell><Cell>The tiniest click sounds like a hammer blow in a quiet house.</Cell><Cell>The tiniest click sounds like a hammer blow in a quiet house.</Cell></Row>
+<Row><Cell>perk_mob_a1_48_name</Cell><Cell>Between Two Candles</Cell><Cell>Between Two Candles</Cell></Row>
+<Row><Cell>perk_mob_a1_48_desc</Cell><Cell>At night, your visibility falls by 10%.</Cell><Cell>At night, your visibility falls by 10%.</Cell></Row>
+<Row><Cell>perk_mob_a1_48_lore_desc</Cell><Cell>One flame dazzles the eye, the next casts a shadow for you.</Cell><Cell>One flame dazzles the eye, the next casts a shadow for you.</Cell></Row>
+<Row><Cell>perk_mob_a1_50_name</Cell><Cell>The Rope Dancer</Cell><Cell>The Rope Dancer</Cell></Row>
+<Row><Cell>perk_mob_a1_50_desc</Cell><Cell>When your armour is light enough to move freely, attacks cost 5% less Stamina and dodges cost 8% less.</Cell><Cell>When your armour is light enough to move freely, attacks cost 5% less Stamina and dodges cost 8% less.</Cell></Row>
+<Row><Cell>perk_mob_a1_50_lore_desc</Cell><Cell>A man who dances above the market square leaves his mail at home.</Cell><Cell>A man who dances above the market square leaves his mail at home.</Cell></Row>
+<Row><Cell>perk_mob_a2_32_name</Cell><Cell>A Crust Till Compline</Cell><Cell>A Crust Till Compline</Cell></Row>
+<Row><Cell>perk_mob_a2_32_desc</Cell><Cell>You lose Nourishment 8% more slowly.</Cell><Cell>You lose Nourishment 8% more slowly.</Cell></Row>
+<Row><Cell>perk_mob_a2_32_lore_desc</Cell><Cell>A heel of yesterday's loaf will carry you through to evening prayers.</Cell><Cell>A heel of yesterday's loaf will carry you through to evening prayers.</Cell></Row>
+<Row><Cell>perk_mob_a2_34_name</Cell><Cell>Bind It Tight</Cell><Cell>Bind It Tight</Cell></Row>
+<Row><Cell>perk_mob_a2_34_desc</Cell><Cell>Your bandages are 12% more effective.</Cell><Cell>Your bandages are 12% more effective.</Cell></Row>
+<Row><Cell>perk_mob_a2_34_lore_desc</Cell><Cell>You've torn enough good shirts to know how a bandage ought to sit.</Cell><Cell>You've torn enough good shirts to know how a bandage ought to sit.</Cell></Row>
+<Row><Cell>perk_mob_a2_36_name</Cell><Cell>Clean Linen</Cell><Cell>Clean Linen</Cell></Row>
+<Row><Cell>perk_mob_a2_36_desc</Cell><Cell>When you go to bed clean, you heal 15% faster in your sleep.</Cell><Cell>When you go to bed clean, you heal 15% faster in your sleep.</Cell></Row>
+<Row><Cell>perk_mob_a2_36_lore_desc</Cell><Cell>No physician ever prescribed a night in a filthy shirt.</Cell><Cell>No physician ever prescribed a night in a filthy shirt.</Cell></Row>
+<Row><Cell>perk_mob_a2_38_name</Cell><Cell>The Reaper's Supper</Cell><Cell>The Reaper's Supper</Cell></Row>
+<Row><Cell>perk_mob_a2_38_desc</Cell><Cell>Food restores 15% more Health.</Cell><Cell>Food restores 15% more Health.</Cell></Row>
+<Row><Cell>perk_mob_a2_38_lore_desc</Cell><Cell>After a long day in the rye, even thin broth puts flesh on your bones.</Cell><Cell>After a long day in the rye, even thin broth puts flesh on your bones.</Cell></Row>
+<Row><Cell>perk_mob_a2_40_name</Cell><Cell>A Second Pair of Lungs</Cell><Cell>A Second Pair of Lungs</Cell></Row>
+<Row><Cell>perk_mob_a2_40_desc</Cell><Cell>Sprinting costs 8% less Stamina.</Cell><Cell>Sprinting costs 8% less Stamina.</Cell></Row>
+<Row><Cell>perk_mob_a2_40_lore_desc</Cell><Cell>Just beyond the stitch in your side lies another mile.</Cell><Cell>Just beyond the stitch in your side lies another mile.</Cell></Row>
+<Row><Cell>perk_mob_a2_42_name</Cell><Cell>A Skull of Flint</Cell><Cell>A Skull of Flint</Cell></Row>
+<Row><Cell>perk_mob_a2_42_desc</Cell><Cell>You gain 2 Armour while wearing a helmet.</Cell><Cell>You gain 2 Armour while wearing a helmet.</Cell></Row>
+<Row><Cell>perk_mob_a2_42_lore_desc</Cell><Cell>The village boys used to wager which would crack first, your head or the hazelnut.</Cell><Cell>The village boys used to wager which would crack first, your head or the hazelnut.</Cell></Row>
+<Row><Cell>perk_mob_a2_44_name</Cell><Cell>Pilgrim's Pace</Cell><Cell>Pilgrim's Pace</Cell></Row>
+<Row><Cell>perk_mob_a2_44_desc</Cell><Cell>You lose Energy 7% more slowly.</Cell><Cell>You lose Energy 7% more slowly.</Cell></Row>
+<Row><Cell>perk_mob_a2_44_lore_desc</Cell><Cell>You'll reach the shrine in good time if you can keep the same pace all day.</Cell><Cell>You'll reach the shrine in good time if you can keep the same pace all day.</Cell></Row>
+<Row><Cell>perk_mob_a2_46_name</Cell><Cell>A Ready Vein</Cell><Cell>A Ready Vein</Cell></Row>
+<Row><Cell>perk_mob_a2_46_desc</Cell><Cell>Healing potions restore your Health 10% faster.</Cell><Cell>Healing potions restore your Health 10% faster.</Cell></Row>
+<Row><Cell>perk_mob_a2_46_lore_desc</Cell><Cell>Before the cork hits the floor, you can feel the warmth in your fingers.</Cell><Cell>Before the cork hits the floor, you can feel the warmth in your fingers.</Cell></Row>
+<Row><Cell>perk_mob_a2_48_name</Cell><Cell>Breath Between Blows</Cell><Cell>Breath Between Blows</Cell></Row>
+<Row><Cell>perk_mob_a2_48_desc</Cell><Cell>When you are outnumbered, your Stamina recovers up to 8% faster.</Cell><Cell>When you are outnumbered, your Stamina recovers up to 8% faster.</Cell></Row>
+<Row><Cell>perk_mob_a2_48_lore_desc</Cell><Cell>When one man draws back to strike, take the breath his neighbour denied you.</Cell><Cell>When one man draws back to strike, take the breath his neighbour denied you.</Cell></Row>
+<Row><Cell>perk_mob_a2_50_name</Cell><Cell>One Foot in the Grave</Cell><Cell>One Foot in the Grave</Cell></Row>
+<Row><Cell>perk_mob_a2_50_desc</Cell><Cell>Below 25 Health in combat, you gain 6 Armour and recover Stamina 15% faster.</Cell><Cell>Below 25 Health in combat, you gain 6 Armour and recover Stamina 15% faster.</Cell></Row>
+<Row><Cell>perk_mob_a2_50_lore_desc</Cell><Cell>You'll have the gravedigger measure you twice before he earns his fee.</Cell><Cell>You'll have the gravedigger measure you twice before he earns his fee.</Cell></Row>
+<Row><Cell>perk_mob_a3_32_name</Cell><Cell>A Penny for the Bailiff</Cell><Cell>A Penny for the Bailiff</Cell></Row>
+<Row><Cell>perk_mob_a3_32_desc</Cell><Cell>Guards fine you 10% less.</Cell><Cell>Guards fine you 10% less.</Cell></Row>
+<Row><Cell>perk_mob_a3_32_lore_desc</Cell><Cell>A little courtesy costs you less than a quarrel with the watch.</Cell><Cell>A little courtesy costs you less than a quarrel with the watch.</Cell></Row>
+<Row><Cell>perk_mob_a3_34_name</Cell><Cell>A Word with the Smith</Cell><Cell>A Word with the Smith</Cell></Row>
+<Row><Cell>perk_mob_a3_34_desc</Cell><Cell>Craftsmen charge you 8% less for repairs.</Cell><Cell>Craftsmen charge you 8% less for repairs.</Cell></Row>
+<Row><Cell>perk_mob_a3_34_lore_desc</Cell><Cell>Ask a smith about his anvil before you ask him for a price.</Cell><Cell>Ask a smith about his anvil before you ask him for a price.</Cell></Row>
+<Row><Cell>perk_mob_a3_36_name</Cell><Cell>Sunday Best</Cell><Cell>Sunday Best</Cell></Row>
+<Row><Cell>perk_mob_a3_36_desc</Cell><Cell>Your body and clothes get dirty 10% more slowly.</Cell><Cell>Your body and clothes get dirty 10% more slowly.</Cell></Row>
+<Row><Cell>perk_mob_a3_36_lore_desc</Cell><Cell>You can cross a muddy yard without taking half of it to Mass.</Cell><Cell>You can cross a muddy yard without taking half of it to Mass.</Cell></Row>
+<Row><Cell>perk_mob_a3_38_name</Cell><Cell>The Common Tongue</Cell><Cell>The Common Tongue</Cell></Row>
+<Row><Cell>perk_mob_a3_38_desc</Cell><Cell>You gain +1 to Persuasion and Impression when speaking to commoners.</Cell><Cell>You gain +1 to Persuasion and Impression when speaking to commoners.</Cell></Row>
+<Row><Cell>perk_mob_a3_38_lore_desc</Cell><Cell>You've hauled enough dung to know when to leave the Latin out.</Cell><Cell>You've hauled enough dung to know when to leave the Latin out.</Cell></Row>
+<Row><Cell>perk_mob_a3_40_name</Cell><Cell>Plead the King's Peace</Cell><Cell>Plead the King's Peace</Cell></Row>
+<Row><Cell>perk_mob_a3_40_desc</Cell><Cell>You gain +2 to Persuasion when answering a guard's accusation.</Cell><Cell>You gain +2 to Persuasion when answering a guard's accusation.</Cell></Row>
+<Row><Cell>perk_mob_a3_40_lore_desc</Cell><Cell>A guard likes to hear how much trouble he's saved the king.</Cell><Cell>A guard likes to hear how much trouble he's saved the king.</Cell></Row>
+<Row><Cell>perk_mob_a3_42_name</Cell><Cell>Tavern Gossip</Cell><Cell>Tavern Gossip</Cell></Row>
+<Row><Cell>perk_mob_a3_42_desc</Cell><Cell>Changes to your reputation, good or bad, spread 8% further.</Cell><Cell>Changes to your reputation, good or bad, spread 8% further.</Cell></Row>
+<Row><Cell>perk_mob_a3_42_lore_desc</Cell><Cell>A tale that earns one free drink will be in the next parish by morning.</Cell><Cell>A tale that earns one free drink will be in the next parish by morning.</Cell></Row>
+<Row><Cell>perk_mob_a3_44_name</Cell><Cell>Cloth Hall Bargain</Cell><Cell>Cloth Hall Bargain</Cell></Row>
+<Row><Cell>perk_mob_a3_44_desc</Cell><Cell>You get 3% better prices when buying or selling weapons, armour and clothing.</Cell><Cell>You get 3% better prices when buying or selling weapons, armour and clothing.</Cell></Row>
+<Row><Cell>perk_mob_a3_44_lore_desc</Cell><Cell>You know the price of good wool down to the last ell.</Cell><Cell>You know the price of good wool down to the last ell.</Cell></Row>
+<Row><Cell>perk_mob_a3_46_name</Cell><Cell>A Velvet Threat</Cell><Cell>A Velvet Threat</Cell></Row>
+<Row><Cell>perk_mob_a3_46_desc</Cell><Cell>You gain +1 to Coercion and Domination in dialogue.</Cell><Cell>You gain +1 to Coercion and Domination in dialogue.</Cell></Row>
+<Row><Cell>perk_mob_a3_46_lore_desc</Cell><Cell>The quietest man at the table can still make the cups rattle.</Cell><Cell>The quietest man at the table can still make the cups rattle.</Cell></Row>
+<Row><Cell>perk_mob_a3_48_name</Cell><Cell>The Good Name</Cell><Cell>The Good Name</Cell></Row>
+<Row><Cell>perk_mob_a3_48_desc</Cell><Cell>You lose 5% less reputation when you give offence.</Cell><Cell>You lose 5% less reputation when you give offence.</Cell></Row>
+<Row><Cell>perk_mob_a3_48_lore_desc</Cell><Cell>A good name buys you the benefit of one small doubt.</Cell><Cell>A good name buys you the benefit of one small doubt.</Cell></Row>
+<Row><Cell>perk_mob_a3_50_name</Cell><Cell>The Envoy's Seal</Cell><Cell>The Envoy's Seal</Cell></Row>
+<Row><Cell>perk_mob_a3_50_desc</Cell><Cell>You gain +1 to Persuasion, Impression and Presence in dialogue.</Cell><Cell>You gain +1 to Persuasion, Impression and Presence in dialogue.</Cell></Row>
+<Row><Cell>perk_mob_a3_50_lore_desc</Cell><Cell>You can make a request sound as though a dozen lords have already signed it.</Cell><Cell>You can make a request sound as though a dozen lords have already signed it.</Cell></Row>
+<Row><Cell>perk_mob_s6_32_name</Cell><Cell>Cool Cellar</Cell><Cell>Cool Cellar</Cell></Row>
+<Row><Cell>perk_mob_s6_32_desc</Cell><Cell>Raw food and herbs in your inventory spoil 10% more slowly.</Cell><Cell>Raw food and herbs in your inventory spoil 10% more slowly.</Cell></Row>
+<Row><Cell>perk_mob_s6_32_lore_desc</Cell><Cell>The sun makes short work of a week's gathering.</Cell><Cell>The sun makes short work of a week's gathering.</Cell></Row>
+<Row><Cell>perk_mob_s6_34_name</Cell><Cell>A Smaller Spoon</Cell><Cell>A Smaller Spoon</Cell></Row>
+<Row><Cell>perk_mob_s6_34_desc</Cell><Cell>Potions fill your stomach 10% less.</Cell><Cell>Potions fill your stomach 10% less.</Cell></Row>
+<Row><Cell>perk_mob_s6_34_lore_desc</Cell><Cell>If you need a bowl to take your medicine, find another apothecary.</Cell><Cell>If you need a bowl to take your medicine, find another apothecary.</Cell></Row>
+<Row><Cell>perk_mob_s6_36_name</Cell><Cell>The Scrivener's Scale</Cell><Cell>The Scrivener's Scale</Cell></Row>
+<Row><Cell>perk_mob_s6_36_desc</Cell><Cell>Get 4% better prices buying and selling potions, herbs, recipes and books.</Cell><Cell>Get 4% better prices buying and selling potions, herbs, recipes and books.</Cell></Row>
+<Row><Cell>perk_mob_s6_36_lore_desc</Cell><Cell>When the apothecary weighs his wares, you weigh his thumb.</Cell><Cell>When the apothecary weighs his wares, you weigh his thumb.</Cell></Row>
+<Row><Cell>perk_mob_s6_38_name</Cell><Cell>The Swift Draught</Cell><Cell>The Swift Draught</Cell></Row>
+<Row><Cell>perk_mob_s6_38_desc</Cell><Cell>Healing potions restore Health 7% faster. Potions give 5% less Nourishment.</Cell><Cell>Healing potions restore Health 7% faster. Potions give 5% less Nourishment.</Cell></Row>
+<Row><Cell>perk_mob_s6_38_lore_desc</Cell><Cell>The sooner the wound closes, the sooner you can use the good linen again.</Cell><Cell>The sooner the wound closes, the sooner you can use the good linen again.</Cell></Row>
+<Row><Cell>perk_mob_s6_40_name</Cell><Cell>The Black Vial</Cell><Cell>The Black Vial</Cell></Row>
+<Row><Cell>perk_mob_s6_40_desc</Cell><Cell>A dose of poison covers 12% more arrows and lasts for 12% more weapon hits.</Cell><Cell>A dose of poison covers 12% more arrows and lasts for 12% more weapon hits.</Cell></Row>
+<Row><Cell>perk_mob_s6_40_lore_desc</Cell><Cell>Keep that one on a shelf of its own.</Cell><Cell>Keep that one on a shelf of its own.</Cell></Row>
+<Row><Cell>perk_mob_s6_42_name</Cell><Cell>Before Matins</Cell><Cell>Before Matins</Cell></Row>
+<Row><Cell>perk_mob_s6_42_desc</Cell><Cell>Between midnight and dawn, small brewing mistakes are easier to get away with.</Cell><Cell>Between midnight and dawn, small brewing mistakes are easier to get away with.</Cell></Row>
+<Row><Cell>perk_mob_s6_42_lore_desc</Cell><Cell>Only the cock and the sexton know how early you rise.</Cell><Cell>Only the cock and the sexton know how early you rise.</Cell></Row>
+<Row><Cell>perk_mob_s6_44_name</Cell><Cell>Distilled Mercy</Cell><Cell>Distilled Mercy</Cell></Row>
+<Row><Cell>perk_mob_s6_44_desc</Cell><Cell>Healing potions restore 8% more Health.</Cell><Cell>Healing potions restore 8% more Health.</Cell></Row>
+<Row><Cell>perk_mob_s6_44_lore_desc</Cell><Cell>The better the draught, the less time you spend listening to a surgeon sharpen his saw.</Cell><Cell>The better the draught, the less time you spend listening to a surgeon sharpen his saw.</Cell></Row>
+<Row><Cell>perk_mob_s6_46_name</Cell><Cell>A Practised Eye</Cell><Cell>A Practised Eye</Cell></Row>
+<Row><Cell>perk_mob_s6_46_desc</Cell><Cell>Brewing tolerates a little more error when determining potion quality.</Cell><Cell>Brewing tolerates a little more error when determining potion quality.</Cell></Row>
+<Row><Cell>perk_mob_s6_46_lore_desc</Cell><Cell>You can tell a rolling boil from a simmer across a smoky room.</Cell><Cell>You can tell a rolling boil from a simmer across a smoky room.</Cell></Row>
+<Row><Cell>perk_mob_s6_48_name</Cell><Cell>A Drop to Spare</Cell><Cell>A Drop to Spare</Cell></Row>
+<Row><Cell>perk_mob_s6_48_desc</Cell><Cell>Each successful brew yields one extra potion of the same quality.</Cell><Cell>Each successful brew yields one extra potion of the same quality.</Cell></Row>
+<Row><Cell>perk_mob_s6_48_lore_desc</Cell><Cell>There is always another mouthful in the neck of the still.</Cell><Cell>There is always another mouthful in the neck of the still.</Cell></Row>
+<Row><Cell>perk_mob_s6_50_name</Cell><Cell>The Emperor's Physic</Cell><Cell>The Emperor's Physic</Cell></Row>
+<Row><Cell>perk_mob_s6_50_desc</Cell><Cell>Gain more leeway when brewing. Healing potions restore 6% more Health and work 8% faster.</Cell><Cell>Gain more leeway when brewing. Healing potions restore 6% more Health and work 8% faster.</Cell></Row>
+<Row><Cell>perk_mob_s6_50_lore_desc</Cell><Cell>Even an emperor must swallow something bitter now and then.</Cell><Cell>Even an emperor must swallow something bitter now and then.</Cell></Row>
+<Row><Cell>perk_mob_s8_32_name</Cell><Cell>Guild Rates</Cell><Cell>Guild Rates</Cell></Row>
+<Row><Cell>perk_mob_s8_32_desc</Cell><Cell>Pay craftsmen 6% less for repairs and gain a little Craftsmanship experience from the work.</Cell><Cell>Pay craftsmen 6% less for repairs and gain a little Craftsmanship experience from the work.</Cell></Row>
+<Row><Cell>perk_mob_s8_32_lore_desc</Cell><Cell>One smith knows what another paid for his charcoal.</Cell><Cell>One smith knows what another paid for his charcoal.</Cell></Row>
+<Row><Cell>perk_mob_s8_34_name</Cell><Cell>Last and Awl</Cell><Cell>Last and Awl</Cell></Row>
+<Row><Cell>perk_mob_s8_34_desc</Cell><Cell>Repairs use 15% less of a cobbler's kit.</Cell><Cell>Repairs use 15% less of a cobbler's kit.</Cell></Row>
+<Row><Cell>perk_mob_s8_34_lore_desc</Cell><Cell>The road to Kuttenberg is paved with worn soles.</Cell><Cell>The road to Kuttenberg is paved with worn soles.</Cell></Row>
+<Row><Cell>perk_mob_s8_36_name</Cell><Cell>The Spare Pin</Cell><Cell>The Spare Pin</Cell></Row>
+<Row><Cell>perk_mob_s8_36_desc</Cell><Cell>When forging an item, you can recover up to one extra lockpick from the offcuts.</Cell><Cell>When forging an item, you can recover up to one extra lockpick from the offcuts.</Cell></Row>
+<Row><Cell>perk_mob_s8_36_lore_desc</Cell><Cell>A finger of iron is too little for a nail and just right for a lockpick.</Cell><Cell>A finger of iron is too little for a nail and just right for a lockpick.</Cell></Row>
+<Row><Cell>perk_mob_s8_38_name</Cell><Cell>Proof of Steel</Cell><Cell>Proof of Steel</Cell></Row>
+<Row><Cell>perk_mob_s8_38_desc</Cell><Cell>Your equipment takes 7% less wear from damage.</Cell><Cell>Your equipment takes 7% less wear from damage.</Cell></Row>
+<Row><Cell>perk_mob_s8_38_lore_desc</Cell><Cell>A blow leaves its signature. A good smith can read it.</Cell><Cell>A blow leaves its signature. A good smith can read it.</Cell></Row>
+<Row><Cell>perk_mob_s8_40_name</Cell><Cell>Cold Rivets</Cell><Cell>Cold Rivets</Cell></Row>
+<Row><Cell>perk_mob_s8_40_desc</Cell><Cell>Your weapons and shields take 12% less wear from blocking.</Cell><Cell>Your weapons and shields take 12% less wear from blocking.</Cell></Row>
+<Row><Cell>perk_mob_s8_40_lore_desc</Cell><Cell>The smallest rivet in the rim has saved more hands than any relic.</Cell><Cell>The smallest rivet in the rim has saved more hands than any relic.</Cell></Row>
+<Row><Cell>perk_mob_s8_42_name</Cell><Cell>Fine Balance</Cell><Cell>Fine Balance</Cell></Row>
+<Row><Cell>perk_mob_s8_42_desc</Cell><Cell>Using a weapon wears it down 6% more slowly.</Cell><Cell>Using a weapon wears it down 6% more slowly.</Cell></Row>
+<Row><Cell>perk_mob_s8_42_lore_desc</Cell><Cell>A blade that sits well in the hand meets fewer stones.</Cell><Cell>A blade that sits well in the hand meets fewer stones.</Cell></Row>
+<Row><Cell>perk_mob_s8_44_name</Cell><Cell>Master's Mark</Cell><Cell>Master's Mark</Cell></Row>
+<Row><Cell>perk_mob_s8_44_desc</Cell><Cell>Weapons, armour and clothing fetch 5% more when you sell them.</Cell><Cell>Weapons, armour and clothing fetch 5% more when you sell them.</Cell></Row>
+<Row><Cell>perk_mob_s8_44_lore_desc</Cell><Cell>Your stamp is worth a few groschen even on a worn blade.</Cell><Cell>Your stamp is worth a few groschen even on a worn blade.</Cell></Row>
+<Row><Cell>perk_mob_s8_46_name</Cell><Cell>Charcoal and Chalk</Cell><Cell>Charcoal and Chalk</Cell></Row>
+<Row><Cell>perk_mob_s8_46_desc</Cell><Cell>Lockpicks take 10% less damage and craftsmen charge 5% less for repairs.</Cell><Cell>Lockpicks take 10% less damage and craftsmen charge 5% less for repairs.</Cell></Row>
+<Row><Cell>perk_mob_s8_46_lore_desc</Cell><Cell>A chalk line shows exactly how much steel the job calls for.</Cell><Cell>A chalk line shows exactly how much steel the job calls for.</Cell></Row>
+<Row><Cell>perk_mob_s8_48_name</Cell><Cell>A Coutelier's Bargain</Cell><Cell>A Coutelier's Bargain</Cell></Row>
+<Row><Cell>perk_mob_s8_48_desc</Cell><Cell>You pay 6% less for weapons, armour and clothing and sell them for 2% more.</Cell><Cell>You pay 6% less for weapons, armour and clothing and sell them for 2% more.</Cell></Row>
+<Row><Cell>perk_mob_s8_48_lore_desc</Cell><Cell>The cutler sells the hilt and the blade separately. So can you.</Cell><Cell>The cutler sells the hilt and the blade separately. So can you.</Cell></Row>
+<Row><Cell>perk_mob_s8_50_name</Cell><Cell>The Kuttenberg Proof</Cell><Cell>The Kuttenberg Proof</Cell></Row>
+<Row><Cell>perk_mob_s8_50_desc</Cell><Cell>Reduce weapon wear, equipment damage and wear from blocking by 5% each.</Cell><Cell>Reduce weapon wear, equipment damage and wear from blocking by 5% each.</Cell></Row>
+<Row><Cell>perk_mob_s8_50_lore_desc</Cell><Cell>When the guild asks for a sample, you hand them the sword at your side.</Cell><Cell>When the guild asks for a sample, you hand them the sword at your side.</Cell></Row>
+<Row><Cell>perk_mob_s13_32_name</Cell><Cell>Table Beer</Cell><Cell>Table Beer</Cell></Row>
+<Row><Cell>perk_mob_s13_32_desc</Cell><Cell>Beer provides 20% more Nourishment.</Cell><Cell>Beer provides 20% more Nourishment.</Cell></Row>
+<Row><Cell>perk_mob_s13_32_lore_desc</Cell><Cell>There is a loaf in every good jug.</Cell><Cell>There is a loaf in every good jug.</Cell></Row>
+<Row><Cell>perk_mob_s13_34_name</Cell><Cell>An Honest Toast</Cell><Cell>An Honest Toast</Cell></Row>
+<Row><Cell>perk_mob_s13_34_desc</Cell><Cell>A drink of beer or wine restores 2 extra Health.</Cell><Cell>A drink of beer or wine restores 2 extra Health.</Cell></Row>
+<Row><Cell>perk_mob_s13_34_lore_desc</Cell><Cell>The first toast is to your health. Occasionally it works.</Cell><Cell>The first toast is to your health. Occasionally it works.</Cell></Row>
+<Row><Cell>perk_mob_s13_36_name</Cell><Cell>The Vintner's Nose</Cell><Cell>The Vintner's Nose</Cell></Row>
+<Row><Cell>perk_mob_s13_36_desc</Cell><Cell>The drawbacks of drunkenness are slightly milder.</Cell><Cell>The drawbacks of drunkenness are slightly milder.</Cell></Row>
+<Row><Cell>perk_mob_s13_36_lore_desc</Cell><Cell>One sniff tells you how much trouble is in the bottle.</Cell><Cell>One sniff tells you how much trouble is in the bottle.</Cell></Row>
+<Row><Cell>perk_mob_s13_38_name</Cell><Cell>Tavern Slippers</Cell><Cell>Tavern Slippers</Cell></Row>
+<Row><Cell>perk_mob_s13_38_desc</Cell><Cell>When drunk indoors you make 12% less noise.</Cell><Cell>When drunk indoors you make 12% less noise.</Cell></Row>
+<Row><Cell>perk_mob_s13_38_lore_desc</Cell><Cell>Empty boots on the stairs have given many a husband away.</Cell><Cell>Empty boots on the stairs have given many a husband away.</Cell></Row>
+<Row><Cell>perk_mob_s13_40_name</Cell><Cell>The Blessed Bench</Cell><Cell>The Blessed Bench</Cell></Row>
+<Row><Cell>perk_mob_s13_40_desc</Cell><Cell>Beds are 8% more comfortable while you are drunk.</Cell><Cell>Beds are 8% more comfortable while you are drunk.</Cell></Row>
+<Row><Cell>perk_mob_s13_40_lore_desc</Cell><Cell>After the third cup even a plank has its charms.</Cell><Cell>After the third cup even a plank has its charms.</Cell></Row>
+<Row><Cell>perk_mob_s13_42_name</Cell><Cell>An Alehouse Wager</Cell><Cell>An Alehouse Wager</Cell></Row>
+<Row><Cell>perk_mob_s13_42_desc</Cell><Cell>A pleasant buzz improves your chance to keep a dice badge after using it, by up to 10 percentage points.</Cell><Cell>A pleasant buzz improves your chance to keep a dice badge after using it, by up to 10 percentage points.</Cell></Row>
+<Row><Cell>perk_mob_s13_42_lore_desc</Cell><Cell>The landlord keeps a close eye on the dice and a poor one on the badges.</Cell><Cell>The landlord keeps a close eye on the dice and a poor one on the badges.</Cell></Row>
+<Row><Cell>perk_mob_s13_44_name</Cell><Cell>A Barrel for a Pillow</Cell><Cell>A Barrel for a Pillow</Cell></Row>
+<Row><Cell>perk_mob_s13_44_desc</Cell><Cell>Take 15% less fall damage when drunk.</Cell><Cell>Take 15% less fall damage when drunk.</Cell></Row>
+<Row><Cell>perk_mob_s13_44_lore_desc</Cell><Cell>The trick is to let the ground come to you.</Cell><Cell>The trick is to let the ground come to you.</Cell></Row>
+<Row><Cell>perk_mob_s13_46_name</Cell><Cell>The Singing Cup</Cell><Cell>The Singing Cup</Cell></Row>
+<Row><Cell>perk_mob_s13_46_desc</Cell><Cell>In the cheerful stage of drinking, gain up to 8% faster Stamina recovery and +2 Impression.</Cell><Cell>In the cheerful stage of drinking, gain up to 8% faster Stamina recovery and +2 Impression.</Cell></Row>
+<Row><Cell>perk_mob_s13_46_lore_desc</Cell><Cell>You remember every verse once somebody else remembers the first.</Cell><Cell>You remember every verse once somebody else remembers the first.</Cell></Row>
+<Row><Cell>perk_mob_s13_48_name</Cell><Cell>A Hair of the Hound</Cell><Cell>A Hair of the Hound</Cell></Row>
+<Row><Cell>perk_mob_s13_48_desc</Cell><Cell>During the pleasant stage of drinking, potions restore up to 6 extra Health.</Cell><Cell>During the pleasant stage of drinking, potions restore up to 6 extra Health.</Cell></Row>
+<Row><Cell>perk_mob_s13_48_lore_desc</Cell><Cell>The bathhouse swears by cold water. Your apothecary has a kinder remedy.</Cell><Cell>The bathhouse swears by cold water. Your apothecary has a kinder remedy.</Cell></Row>
+<Row><Cell>perk_mob_s13_50_name</Cell><Cell>Saints and Sinners</Cell><Cell>Saints and Sinners</Cell></Row>
+<Row><Cell>perk_mob_s13_50_desc</Cell><Cell>A good buzz grants up to +2 Persuasion, 6% more clinch damage and an extra 10 percentage points of chance to keep a used dice badge.</Cell><Cell>A good buzz grants up to +2 Persuasion, 6% more clinch damage and an extra 10 percentage points of chance to keep a used dice badge.</Cell></Row>
+<Row><Cell>perk_mob_s13_50_lore_desc</Cell><Cell>Settle the score with a word, a throw or an arm round the neck.</Cell><Cell>Settle the score with a word, a throw or an arm round the neck.</Cell></Row>
+<Row><Cell>perk_mob_s1_32_name</Cell><Cell>The Carters' Road</Cell><Cell>The Carters' Road</Cell></Row>
+<Row><Cell>perk_mob_s1_32_desc</Cell><Cell>While mounted, you lose Energy 8% more slowly.</Cell><Cell>While mounted, you lose Energy 8% more slowly.</Cell></Row>
+<Row><Cell>perk_mob_s1_32_lore_desc</Cell><Cell>Let the horse do the walking and leave the yawning to the carter.</Cell><Cell>Let the horse do the walking and leave the yawning to the carter.</Cell></Row>
+<Row><Cell>perk_mob_s1_34_name</Cell><Cell>A Knee of Iron</Cell><Cell>A Knee of Iron</Cell></Row>
+<Row><Cell>perk_mob_s1_34_desc</Cell><Cell>You are harder to unseat. Blocking from horseback costs 4% less Stamina.</Cell><Cell>You are harder to unseat. Blocking from horseback costs 4% less Stamina.</Cell></Row>
+<Row><Cell>perk_mob_s1_34_lore_desc</Cell><Cell>A stirrup can break. A well-placed knee will hold.</Cell><Cell>A stirrup can break. A well-placed knee will hold.</Cell></Row>
+<Row><Cell>perk_mob_s1_36_name</Cell><Cell>The Saddle Bow</Cell><Cell>The Saddle Bow</Cell></Row>
+<Row><Cell>perk_mob_s1_36_desc</Cell><Cell>Aiming a ranged weapon from horseback drains 10% less Stamina.</Cell><Cell>Aiming a ranged weapon from horseback drains 10% less Stamina.</Cell></Row>
+<Row><Cell>perk_mob_s1_36_lore_desc</Cell><Cell>Your horse has learnt to breathe in time with you.</Cell><Cell>Your horse has learnt to breathe in time with you.</Cell></Row>
+<Row><Cell>perk_mob_s1_38_name</Cell><Cell>The Horse Fair</Cell><Cell>The Horse Fair</Cell></Row>
+<Row><Cell>perk_mob_s1_38_desc</Cell><Cell>You appear more threatening while mounted.</Cell><Cell>You appear more threatening while mounted.</Cell></Row>
+<Row><Cell>perk_mob_s1_38_lore_desc</Cell><Cell>A tall horse gives a short speech considerable weight.</Cell><Cell>A tall horse gives a short speech considerable weight.</Cell></Row>
+<Row><Cell>perk_mob_s1_40_name</Cell><Cell>Pilgrim's Saddle</Cell><Cell>Pilgrim's Saddle</Cell></Row>
+<Row><Cell>perk_mob_s1_40_desc</Cell><Cell>During fast travel you are 8% less visible and see 8% farther.</Cell><Cell>During fast travel you are 8% less visible and see 8% farther.</Cell></Row>
+<Row><Cell>perk_mob_s1_40_lore_desc</Cell><Cell>Men on the ridge see you long before you see them. Take the low road.</Cell><Cell>Men on the ridge see you long before you see them. Take the low road.</Cell></Row>
+<Row><Cell>perk_mob_s1_42_name</Cell><Cell>A Lighter Hand</Cell><Cell>A Lighter Hand</Cell></Row>
+<Row><Cell>perk_mob_s1_42_desc</Cell><Cell>Melee attacks in the saddle cost 6% less Stamina.</Cell><Cell>Melee attacks in the saddle cost 6% less Stamina.</Cell></Row>
+<Row><Cell>perk_mob_s1_42_lore_desc</Cell><Cell>A loose rein leaves more strength for the sword.</Cell><Cell>A loose rein leaves more strength for the sword.</Cell></Row>
+<Row><Cell>perk_mob_s1_44_name</Cell><Cell>The High Guard</Cell><Cell>The High Guard</Cell></Row>
+<Row><Cell>perk_mob_s1_44_desc</Cell><Cell>Blocking from the saddle costs 10% less Stamina.</Cell><Cell>Blocking from the saddle costs 10% less Stamina.</Cell></Row>
+<Row><Cell>perk_mob_s1_44_lore_desc</Cell><Cell>Up in the saddle, a man can rest his shield on his knee.</Cell><Cell>Up in the saddle, a man can rest his shield on his knee.</Cell></Row>
+<Row><Cell>perk_mob_s1_46_name</Cell><Cell>Full Tilt</Cell><Cell>Full Tilt</Cell></Row>
+<Row><Cell>perk_mob_s1_46_desc</Cell><Cell>Your fully charged attacks from horseback deal 5% more damage.</Cell><Cell>Your fully charged attacks from horseback deal 5% more damage.</Cell></Row>
+<Row><Cell>perk_mob_s1_46_lore_desc</Cell><Cell>When the lance comes down, let the horse put his weight behind it.</Cell><Cell>When the lance comes down, let the horse put his weight behind it.</Cell></Row>
+<Row><Cell>perk_mob_s1_48_name</Cell><Cell>The King's Messenger</Cell><Cell>The King's Messenger</Cell></Row>
+<Row><Cell>perk_mob_s1_48_desc</Cell><Cell>During fast travel you see 5% farther and have a better chance to react to encounters.</Cell><Cell>During fast travel you see 5% farther and have a better chance to react to encounters.</Cell></Row>
+<Row><Cell>perk_mob_s1_48_lore_desc</Cell><Cell>The quickest way through an ambush is to see it from the last hill.</Cell><Cell>The quickest way through an ambush is to see it from the last hill.</Cell></Row>
+<Row><Cell>perk_mob_s1_50_name</Cell><Cell>Lord of the Lists</Cell><Cell>Lord of the Lists</Cell></Row>
+<Row><Cell>perk_mob_s1_50_desc</Cell><Cell>While mounted you gain 3 Armour, spend 4% less Stamina on melee attacks and deal 3% more ranged damage.</Cell><Cell>While mounted you gain 3 Armour, spend 4% less Stamina on melee attacks and deal 3% more ranged damage.</Cell></Row>
+<Row><Cell>perk_mob_s1_50_lore_desc</Cell><Cell>The herald waits until the dust has settled before he calls your name.</Cell><Cell>The herald waits until the dust has settled before he calls your name.</Cell></Row>
+<Row><Cell>perk_mob_s34_32_name</Cell><Cell>Two Pairs of Eyes</Cell><Cell>Two Pairs of Eyes</Cell></Row>
+<Row><Cell>perk_mob_s34_32_desc</Cell><Cell>With an obedient Mutt, gain +2 Vision and see 5% farther during fast travel.</Cell><Cell>With an obedient Mutt, gain +2 Vision and see 5% farther during fast travel.</Cell></Row>
+<Row><Cell>perk_mob_s34_32_lore_desc</Cell><Cell>The twitch of an ear tells you where to look.</Cell><Cell>The twitch of an ear tells you where to look.</Cell></Row>
+<Row><Cell>perk_mob_s34_34_name</Cell><Cell>Shared Blanket</Cell><Cell>Shared Blanket</Cell></Row>
+<Row><Cell>perk_mob_s34_34_desc</Cell><Cell>Camping with an obedient Mutt improves your bed quality in the wilderness.</Cell><Cell>Camping with an obedient Mutt improves your bed quality in the wilderness.</Cell></Row>
+<Row><Cell>perk_mob_s34_34_lore_desc</Cell><Cell>You take the cold end of the blanket. He takes the rest.</Cell><Cell>You take the cold end of the blanket. He takes the rest.</Cell></Row>
+<Row><Cell>perk_mob_s34_36_name</Cell><Cell>A Guildsman's Dog</Cell><Cell>A Guildsman's Dog</Cell></Row>
+<Row><Cell>perk_mob_s34_36_desc</Cell><Cell>An obedient Mutt at your side grants +1 Charisma.</Cell><Cell>An obedient Mutt at your side grants +1 Charisma.</Cell></Row>
+<Row><Cell>perk_mob_s34_36_lore_desc</Cell><Cell>A clean coat and a well-behaved dog make a fine introduction.</Cell><Cell>A clean coat and a well-behaved dog make a fine introduction.</Cell></Row>
+<Row><Cell>perk_mob_s34_38_name</Cell><Cell>Heel and Toe</Cell><Cell>Heel and Toe</Cell></Row>
+<Row><Cell>perk_mob_s34_38_desc</Cell><Cell>With an obedient Mutt alongside, you make 4% less noise.</Cell><Cell>With an obedient Mutt alongside, you make 4% less noise.</Cell></Row>
+<Row><Cell>perk_mob_s34_38_lore_desc</Cell><Cell>He knows the difference between a hand held low and a hand reaching for sausage.</Cell><Cell>He knows the difference between a hand held low and a hand reaching for sausage.</Cell></Row>
+<Row><Cell>perk_mob_s34_40_name</Cell><Cell>Keep the Trail</Cell><Cell>Keep the Trail</Cell></Row>
+<Row><Cell>perk_mob_s34_40_desc</Cell><Cell>Sprinting costs 6% less Stamina while an obedient Mutt is with you.</Cell><Cell>Sprinting costs 6% less Stamina while an obedient Mutt is with you.</Cell></Row>
+<Row><Cell>perk_mob_s34_40_lore_desc</Cell><Cell>The hound sets the pace. Your job is to keep up.</Cell><Cell>The hound sets the pace. Your job is to keep up.</Cell></Row>
+<Row><Cell>perk_mob_s34_42_name</Cell><Cell>One Low Growl</Cell><Cell>One Low Growl</Cell></Row>
+<Row><Cell>perk_mob_s34_42_desc</Cell><Cell>An obedient Mutt makes you more threatening in conversation and combat.</Cell><Cell>An obedient Mutt makes you more threatening in conversation and combat.</Cell></Row>
+<Row><Cell>perk_mob_s34_42_lore_desc</Cell><Cell>The lad with the club is watching your dog instead of your hands.</Cell><Cell>The lad with the club is watching your dog instead of your hands.</Cell></Row>
+<Row><Cell>perk_mob_s34_44_name</Cell><Cell>The Huntsman's Whistle</Cell><Cell>The Huntsman's Whistle</Cell></Row>
+<Row><Cell>perk_mob_s34_44_desc</Cell><Cell>With an obedient Mutt nearby, aiming a ranged weapon drains 6% less Stamina.</Cell><Cell>With an obedient Mutt nearby, aiming a ranged weapon drains 6% less Stamina.</Cell></Row>
+<Row><Cell>perk_mob_s34_44_lore_desc</Cell><Cell>One short whistle and the dog holds still. So do you.</Cell><Cell>One short whistle and the dog holds still. So do you.</Cell></Row>
+<Row><Cell>perk_mob_s34_46_name</Cell><Cell>The Old Drover</Cell><Cell>The Old Drover</Cell></Row>
+<Row><Cell>perk_mob_s34_46_desc</Cell><Cell>With an obedient Mutt alongside, you lose Nourishment and Energy 5% more slowly.</Cell><Cell>With an obedient Mutt alongside, you lose Nourishment and Energy 5% more slowly.</Cell></Row>
+<Row><Cell>perk_mob_s34_46_lore_desc</Cell><Cell>A good dog knows when to press on and when to find a place for lunch.</Cell><Cell>A good dog knows when to press on and when to find a place for lunch.</Cell></Row>
+<Row><Cell>perk_mob_s34_48_name</Cell><Cell>At My Back</Cell><Cell>At My Back</Cell></Row>
+<Row><Cell>perk_mob_s34_48_desc</Cell><Cell>While an obedient Mutt guards your back, blocks and dodges cost 5% less Stamina.</Cell><Cell>While an obedient Mutt guards your back, blocks and dodges cost 5% less Stamina.</Cell></Row>
+<Row><Cell>perk_mob_s34_48_lore_desc</Cell><Cell>There is one direction you no longer need to watch.</Cell><Cell>There is one direction you no longer need to watch.</Cell></Row>
+<Row><Cell>perk_mob_s34_50_name</Cell><Cell>The Wolf of Skalitz</Cell><Cell>The Wolf of Skalitz</Cell></Row>
+<Row><Cell>perk_mob_s34_50_desc</Cell><Cell>With an obedient Mutt, gain 2 Armour, 4% faster Stamina recovery and 4% more unarmed damage.</Cell><Cell>With an obedient Mutt, gain 2 Armour, 4% faster Stamina recovery and 4% more unarmed damage.</Cell></Row>
+<Row><Cell>perk_mob_s34_50_lore_desc</Cell><Cell>The two of you have come a long way from the butcher's yard.</Cell><Cell>The two of you have come a long way from the butcher's yard.</Cell></Row>
+<Row><Cell>perk_mob_s26_32_name</Cell><Cell>A Scribe's Cushion</Cell><Cell>A Scribe's Cushion</Cell></Row>
+<Row><Cell>perk_mob_s26_32_desc</Cell><Cell>The Comfort benefit of sitting increases by 15%, helping you study faster.</Cell><Cell>The Comfort benefit of sitting increases by 15%, helping you study faster.</Cell></Row>
+<Row><Cell>perk_mob_s26_32_lore_desc</Cell><Cell>A soft seat is the beginning of a fine education.</Cell><Cell>A soft seat is the beginning of a fine education.</Cell></Row>
+<Row><Cell>perk_mob_s26_34_name</Cell><Cell>Margins of the Law</Cell><Cell>Margins of the Law</Cell></Row>
+<Row><Cell>perk_mob_s26_34_desc</Cell><Cell>Fines imposed by guards are 6% lower.</Cell><Cell>Fines imposed by guards are 6% lower.</Cell></Row>
+<Row><Cell>perk_mob_s26_34_lore_desc</Cell><Cell>The bit the bailiff forgets to read is usually in the margin.</Cell><Cell>The bit the bailiff forgets to read is usually in the margin.</Cell></Row>
+<Row><Cell>perk_mob_s26_36_name</Cell><Cell>The Lectern</Cell><Cell>The Lectern</Cell></Row>
+<Row><Cell>perk_mob_s26_36_desc</Cell><Cell>While standing still you lose Nourishment and Energy 10% more slowly.</Cell><Cell>While standing still you lose Nourishment and Energy 10% more slowly.</Cell></Row>
+<Row><Cell>perk_mob_s26_36_lore_desc</Cell><Cell>A long sermon is good practice for a hard winter.</Cell><Cell>A long sermon is good practice for a hard winter.</Cell></Row>
+<Row><Cell>perk_mob_s26_38_name</Cell><Cell>A Barber's Manual</Cell><Cell>A Barber's Manual</Cell></Row>
+<Row><Cell>perk_mob_s26_38_desc</Cell><Cell>Your bandages are 7% more effective and you heal 7% faster in your sleep.</Cell><Cell>Your bandages are 7% more effective and you heal 7% faster in your sleep.</Cell></Row>
+<Row><Cell>perk_mob_s26_38_lore_desc</Cell><Cell>The drawing of the knot was worth the price of the book.</Cell><Cell>The drawing of the knot was worth the price of the book.</Cell></Row>
+<Row><Cell>perk_mob_s26_40_name</Cell><Cell>The Bookseller's Friend</Cell><Cell>The Bookseller's Friend</Cell></Row>
+<Row><Cell>perk_mob_s26_40_desc</Cell><Cell>Books, recipes, herbs and potions cost you 5% less.</Cell><Cell>Books, recipes, herbs and potions cost you 5% less.</Cell></Row>
+<Row><Cell>perk_mob_s26_40_lore_desc</Cell><Cell>Buy two volumes and the man will throw in a sermon.</Cell><Cell>Buy two volumes and the man will throw in a sermon.</Cell></Row>
+<Row><Cell>perk_mob_s26_42_name</Cell><Cell>The Disputation</Cell><Cell>The Disputation</Cell></Row>
+<Row><Cell>perk_mob_s26_42_desc</Cell><Cell>Gain +1 Persuasion in dialogue.</Cell><Cell>Gain +1 Persuasion in dialogue.</Cell></Row>
+<Row><Cell>perk_mob_s26_42_lore_desc</Cell><Cell>Let the other fellow choose his words. With luck he will choose yours.</Cell><Cell>Let the other fellow choose his words. With luck he will choose yours.</Cell></Row>
+<Row><Cell>perk_mob_s26_44_name</Cell><Cell>The Learned Herbal</Cell><Cell>The Learned Herbal</Cell></Row>
+<Row><Cell>perk_mob_s26_44_desc</Cell><Cell>You have a little more leeway when brewing. Raw food and herbs spoil 6% more slowly.</Cell><Cell>You have a little more leeway when brewing. Raw food and herbs spoil 6% more slowly.</Cell></Row>
+<Row><Cell>perk_mob_s26_44_lore_desc</Cell><Cell>You can tell which part of the plant the author meant, even when the painter could not.</Cell><Cell>You can tell which part of the plant the author meant, even when the painter could not.</Cell></Row>
+<Row><Cell>perk_mob_s26_46_name</Cell><Cell>A Doctor's Regimen</Cell><Cell>A Doctor's Regimen</Cell></Row>
+<Row><Cell>perk_mob_s26_46_desc</Cell><Cell>Healing potions restore 6% more Health and healing food restores 8% more.</Cell><Cell>Healing potions restore 6% more Health and healing food restores 8% more.</Cell></Row>
+<Row><Cell>perk_mob_s26_46_lore_desc</Cell><Cell>For once the physician's orders include supper.</Cell><Cell>For once the physician's orders include supper.</Cell></Row>
+<Row><Cell>perk_mob_s26_48_name</Cell><Cell>Canon and Custom</Cell><Cell>Canon and Custom</Cell></Row>
+<Row><Cell>perk_mob_s26_48_desc</Cell><Cell>When answering an accusation, gain +1 Persuasion and +2 Impression.</Cell><Cell>When answering an accusation, gain +1 Persuasion and +2 Impression.</Cell></Row>
+<Row><Cell>perk_mob_s26_48_lore_desc</Cell><Cell>It helps to know which court the man in front of you answers to.</Cell><Cell>It helps to know which court the man in front of you answers to.</Cell></Row>
+<Row><Cell>perk_mob_s26_50_name</Cell><Cell>Master of Seven Arts</Cell><Cell>Master of Seven Arts</Cell></Row>
+<Row><Cell>perk_mob_s26_50_desc</Cell><Cell>Gain +1 to skill checks and 12% more experience from them.</Cell><Cell>Gain +1 to skill checks and 12% more experience from them.</Cell></Row>
+<Row><Cell>perk_mob_s26_50_lore_desc</Cell><Cell>An evening spent with seven books can save a week on the road.</Cell><Cell>An evening spent with seven books can save a week on the road.</Cell></Row>
+<Row><Cell>perk_mob_s0_32_name</Cell><Cell>The Sexton's Step</Cell><Cell>The Sexton's Step</Cell></Row>
+<Row><Cell>perk_mob_s0_32_desc</Cell><Cell>You make 10% less noise sneaking indoors.</Cell><Cell>You make 10% less noise sneaking indoors.</Cell></Row>
+<Row><Cell>perk_mob_s0_32_lore_desc</Cell><Cell>A sexton learns precisely which board will wake the priest.</Cell><Cell>A sexton learns precisely which board will wake the priest.</Cell></Row>
+<Row><Cell>perk_mob_s0_34_name</Cell><Cell>Soft Bracken</Cell><Cell>Soft Bracken</Cell></Row>
+<Row><Cell>perk_mob_s0_34_desc</Cell><Cell>Moving through bushes makes 15% less noise.</Cell><Cell>Moving through bushes makes 15% less noise.</Cell></Row>
+<Row><Cell>perk_mob_s0_34_lore_desc</Cell><Cell>Move the branch by its root and the leaves keep your secret.</Cell><Cell>Move the branch by its root and the leaves keep your secret.</Cell></Row>
+<Row><Cell>perk_mob_s0_36_name</Cell><Cell>Gutter Cat</Cell><Cell>Gutter Cat</Cell></Row>
+<Row><Cell>perk_mob_s0_36_desc</Cell><Cell>You take 15% less fall damage while crouched.</Cell><Cell>You take 15% less fall damage while crouched.</Cell></Row>
+<Row><Cell>perk_mob_s0_36_lore_desc</Cell><Cell>You can tell how high a wall is by the state of the beggar on the other side.</Cell><Cell>You can tell how high a wall is by the state of the beggar on the other side.</Cell></Row>
+<Row><Cell>perk_mob_s0_38_name</Cell><Cell>Still as Stone</Cell><Cell>Still as Stone</Cell></Row>
+<Row><Cell>perk_mob_s0_38_desc</Cell><Cell>Stand still and your visibility drops by 10%.</Cell><Cell>Stand still and your visibility drops by 10%.</Cell></Row>
+<Row><Cell>perk_mob_s0_38_lore_desc</Cell><Cell>A watchman has little cause to count the same gargoyle twice.</Cell><Cell>A watchman has little cause to count the same gargoyle twice.</Cell></Row>
+<Row><Cell>perk_mob_s0_40_name</Cell><Cell>Hare's Passage</Cell><Cell>Hare's Passage</Cell></Row>
+<Row><Cell>perk_mob_s0_40_desc</Cell><Cell>You move 8% faster when sneaking outdoors.</Cell><Cell>You move 8% faster when sneaking outdoors.</Cell></Row>
+<Row><Cell>perk_mob_s0_40_lore_desc</Cell><Cell>You have followed enough hares through the wheat to know the shortest way out.</Cell><Cell>You have followed enough hares through the wheat to know the shortest way out.</Cell></Row>
+<Row><Cell>perk_mob_s0_42_name</Cell><Cell>A Word in Private</Cell><Cell>A Word in Private</Cell></Row>
+<Row><Cell>perk_mob_s0_42_desc</Cell><Cell>While crouched you make 4% less noise and your stealth takedowns and kills are 8% more effective.</Cell><Cell>While crouched you make 4% less noise and your stealth takedowns and kills are 8% more effective.</Cell></Row>
+<Row><Cell>perk_mob_s0_42_lore_desc</Cell><Cell>An arm round the shoulders can mean a good many things.</Cell><Cell>An arm round the shoulders can mean a good many things.</Cell></Row>
+<Row><Cell>perk_mob_s0_44_name</Cell><Cell>The Poacher's Rest</Cell><Cell>The Poacher's Rest</Cell></Row>
+<Row><Cell>perk_mob_s0_44_desc</Cell><Cell>While crouched, you recover Stamina 4% faster and make 3% less noise.</Cell><Cell>While crouched, you recover Stamina 4% faster and make 3% less noise.</Cell></Row>
+<Row><Cell>perk_mob_s0_44_lore_desc</Cell><Cell>A bent knee makes a good bow rest.</Cell><Cell>A bent knee makes a good bow rest.</Cell></Row>
+<Row><Cell>perk_mob_s0_46_name</Cell><Cell>Cellar Mouse</Cell><Cell>Cellar Mouse</Cell></Row>
+<Row><Cell>perk_mob_s0_46_desc</Cell><Cell>While sneaking indoors, your visibility drops by 8% and your lockpicks make 10% less noise.</Cell><Cell>While sneaking indoors, your visibility drops by 8% and your lockpicks make 10% less noise.</Cell></Row>
+<Row><Cell>perk_mob_s0_46_lore_desc</Cell><Cell>Even the mice in the cellar have learnt to let sleeping dogs lie.</Cell><Cell>Even the mice in the cellar have learnt to let sleeping dogs lie.</Cell></Row>
+<Row><Cell>perk_mob_s0_48_name</Cell><Cell>Last of the Light</Cell><Cell>Last of the Light</Cell></Row>
+<Row><Cell>perk_mob_s0_48_desc</Cell><Cell>When sneaking outdoors, your visibility drops by 10% and your noise by 6%.</Cell><Cell>When sneaking outdoors, your visibility drops by 10% and your noise by 6%.</Cell></Row>
+<Row><Cell>perk_mob_s0_48_lore_desc</Cell><Cell>Your cloak has picked up the colour of every ditch in Bohemia.</Cell><Cell>Your cloak has picked up the colour of every ditch in Bohemia.</Cell></Row>
+<Row><Cell>perk_mob_s0_50_name</Cell><Cell>Without a Witness</Cell><Cell>Without a Witness</Cell></Row>
+<Row><Cell>perk_mob_s0_50_desc</Cell><Cell>You deal 10% more damage to unaware targets. Stealth takedowns and stealth kills are 5% more effective.</Cell><Cell>You deal 10% more damage to unaware targets. Stealth takedowns and stealth kills are 5% more effective.</Cell></Row>
+<Row><Cell>perk_mob_s0_50_lore_desc</Cell><Cell>A good tale requires at least one man to tell it.</Cell><Cell>A good tale requires at least one man to tell it.</Cell></Row>
+<Row><Cell>perk_mob_s14_32_name</Cell><Cell>The Travelling Larder</Cell><Cell>The Travelling Larder</Cell></Row>
+<Row><Cell>perk_mob_s14_32_desc</Cell><Cell>Raw food and herbs spoil 12% more slowly in your pack.</Cell><Cell>Raw food and herbs spoil 12% more slowly in your pack.</Cell></Row>
+<Row><Cell>perk_mob_s14_32_lore_desc</Cell><Cell>A nettle leaf between two cuts of meat buys another mile.</Cell><Cell>A nettle leaf between two cuts of meat buys another mile.</Cell></Row>
+<Row><Cell>perk_mob_s14_34_name</Cell><Cell>The Heather Path</Cell><Cell>The Heather Path</Cell></Row>
+<Row><Cell>perk_mob_s14_34_desc</Cell><Cell>You make 20% less noise pushing through bushes.</Cell><Cell>You make 20% less noise pushing through bushes.</Cell></Row>
+<Row><Cell>perk_mob_s14_34_lore_desc</Cell><Cell>A path need only be as wide as a man's shoulders.</Cell><Cell>A path need only be as wide as a man's shoulders.</Cell></Row>
+<Row><Cell>perk_mob_s14_36_name</Cell><Cell>A Long Harvest</Cell><Cell>A Long Harvest</Cell></Row>
+<Row><Cell>perk_mob_s14_36_desc</Cell><Cell>Collecting herbs gives you a little more Strength experience.</Cell><Cell>Collecting herbs gives you a little more Strength experience.</Cell></Row>
+<Row><Cell>perk_mob_s14_36_lore_desc</Cell><Cell>Try filling a basket without once bending your knees.</Cell><Cell>Try filling a basket without once bending your knees.</Cell></Row>
+<Row><Cell>perk_mob_s14_38_name</Cell><Cell>Peddler of Pelts</Cell><Cell>Peddler of Pelts</Cell></Row>
+<Row><Cell>perk_mob_s14_38_desc</Cell><Cell>Herbs, game, hides and trophies fetch 10% more at market.</Cell><Cell>Herbs, game, hides and trophies fetch 10% more at market.</Cell></Row>
+<Row><Cell>perk_mob_s14_38_lore_desc</Cell><Cell>A tanner pays handsomely for a hide with the ears still on it.</Cell><Cell>A tanner pays handsomely for a hide with the ears still on it.</Cell></Row>
+<Row><Cell>perk_mob_s14_40_name</Cell><Cell>A Hot Supper</Cell><Cell>A Hot Supper</Cell></Row>
+<Row><Cell>perk_mob_s14_40_desc</Cell><Cell>Food restores 10% more Health and you lose Nourishment 4% more slowly.</Cell><Cell>Food restores 10% more Health and you lose Nourishment 4% more slowly.</Cell></Row>
+<Row><Cell>perk_mob_s14_40_lore_desc</Cell><Cell>A hare in the pot is as good as a physician on the road.</Cell><Cell>A hare in the pot is as good as a physician on the road.</Cell></Row>
+<Row><Cell>perk_mob_s14_42_name</Cell><Cell>Where the Deer Lie</Cell><Cell>Where the Deer Lie</Cell></Row>
+<Row><Cell>perk_mob_s14_42_desc</Cell><Cell>In the forest your scent is 12% fainter and you lose Energy 5% more slowly.</Cell><Cell>In the forest your scent is 12% fainter and you lose Energy 5% more slowly.</Cell></Row>
+<Row><Cell>perk_mob_s14_42_lore_desc</Cell><Cell>Choose the hollow on the sheltered side of the hill.</Cell><Cell>Choose the hollow on the sheltered side of the hill.</Cell></Row>
+<Row><Cell>perk_mob_s14_44_name</Cell><Cell>Ash and Yarrow</Cell><Cell>Ash and Yarrow</Cell></Row>
+<Row><Cell>perk_mob_s14_44_desc</Cell><Cell>Bandages are 10% more effective.</Cell><Cell>Bandages are 10% more effective.</Cell></Row>
+<Row><Cell>perk_mob_s14_44_lore_desc</Cell><Cell>There's more to a meadow than fodder.</Cell><Cell>There's more to a meadow than fodder.</Cell></Row>
+<Row><Cell>perk_mob_s14_46_name</Cell><Cell>The Keeper's Trade</Cell><Cell>The Keeper's Trade</Cell></Row>
+<Row><Cell>perk_mob_s14_46_desc</Cell><Cell>Get 6% better buying and selling prices on herbs, game, hides and trophies.</Cell><Cell>Get 6% better buying and selling prices on herbs, game, hides and trophies.</Cell></Row>
+<Row><Cell>perk_mob_s14_46_lore_desc</Cell><Cell>Every keeper knows a buyer who asks few questions.</Cell><Cell>Every keeper knows a buyer who asks few questions.</Cell></Row>
+<Row><Cell>perk_mob_s14_48_name</Cell><Cell>A Dry Pair of Boots</Cell><Cell>A Dry Pair of Boots</Cell></Row>
+<Row><Cell>perk_mob_s14_48_desc</Cell><Cell>Sprinting drains 6% less Stamina. You and your clothes get dirty 8% more slowly.</Cell><Cell>Sprinting drains 6% less Stamina. You and your clothes get dirty 8% more slowly.</Cell></Row>
+<Row><Cell>perk_mob_s14_48_lore_desc</Cell><Cell>When the ford runs high, take the trouble to unlace your boots.</Cell><Cell>When the ford runs high, take the trouble to unlace your boots.</Cell></Row>
+<Row><Cell>perk_mob_s14_50_name</Cell><Cell>King of the Green Wood</Cell><Cell>King of the Green Wood</Cell></Row>
+<Row><Cell>perk_mob_s14_50_desc</Cell><Cell>When sneaking outdoors, aiming costs 10% less Stamina, you make 5% less noise and deal 5% more damage to unaware targets.</Cell><Cell>When sneaking outdoors, aiming costs 10% less Stamina, you make 5% less noise and deal 5% more damage to unaware targets.</Cell></Row>
+<Row><Cell>perk_mob_s14_50_lore_desc</Cell><Cell>In a wood full of eyes and ears, yours are the ones that matter.</Cell><Cell>In a wood full of eyes and ears, yours are the ones that matter.</Cell></Row>
+<Row><Cell>perk_mob_s4_32_name</Cell><Cell>Tallow and Wax</Cell><Cell>Tallow and Wax</Cell></Row>
+<Row><Cell>perk_mob_s4_32_desc</Cell><Cell>Your lockpicks make 15% less noise.</Cell><Cell>Your lockpicks make 15% less noise.</Cell></Row>
+<Row><Cell>perk_mob_s4_32_lore_desc</Cell><Cell>A candle stub costs less than a night in the stocks.</Cell><Cell>A candle stub costs less than a night in the stocks.</Cell></Row>
+<Row><Cell>perk_mob_s4_34_name</Cell><Cell>A Familiar Purse</Cell><Cell>A Familiar Purse</Cell></Row>
+<Row><Cell>perk_mob_s4_34_desc</Cell><Cell>You build up pickpocketing time 6% faster. Bystanders must be 5% closer to notice.</Cell><Cell>You build up pickpocketing time 6% faster. Bystanders must be 5% closer to notice.</Cell></Row>
+<Row><Cell>perk_mob_s4_34_lore_desc</Cell><Cell>Most men tie a purse with the first knot their mother taught them.</Cell><Cell>Most men tie a purse with the first knot their mother taught them.</Cell></Row>
+<Row><Cell>perk_mob_s4_36_name</Cell><Cell>The Rag Merchant</Cell><Cell>The Rag Merchant</Cell></Row>
+<Row><Cell>perk_mob_s4_36_desc</Cell><Cell>Stolen goods lose their stolen status 8% faster.</Cell><Cell>Stolen goods lose their stolen status 8% faster.</Cell></Row>
+<Row><Cell>perk_mob_s4_36_lore_desc</Cell><Cell>By the time a coat has changed hands twice, who can say whose it was?</Cell><Cell>By the time a coat has changed hands twice, who can say whose it was?</Cell></Row>
+<Row><Cell>perk_mob_s4_38_name</Cell><Cell>Quiet Splinter</Cell><Cell>Quiet Splinter</Cell></Row>
+<Row><Cell>perk_mob_s4_38_desc</Cell><Cell>Your lockpicks take 10% less damage.</Cell><Cell>Your lockpicks take 10% less damage.</Cell></Row>
+<Row><Cell>perk_mob_s4_38_lore_desc</Cell><Cell>When the iron begins to sing, ease off.</Cell><Cell>When the iron begins to sing, ease off.</Cell></Row>
+<Row><Cell>perk_mob_s4_40_name</Cell><Cell>Two Sets of Books</Cell><Cell>Two Sets of Books</Cell></Row>
+<Row><Cell>perk_mob_s4_40_desc</Cell><Cell>Selling stolen goods is easier. Successful sales earn a little Stealth and Thievery experience.</Cell><Cell>Selling stolen goods is easier. Successful sales earn a little Stealth and Thievery experience.</Cell></Row>
+<Row><Cell>perk_mob_s4_40_lore_desc</Cell><Cell>One ledger for the bailiff, one for the business.</Cell><Cell>One ledger for the bailiff, one for the business.</Cell></Row>
+<Row><Cell>perk_mob_s4_42_name</Cell><Cell>Cuff and Hem</Cell><Cell>Cuff and Hem</Cell></Row>
+<Row><Cell>perk_mob_s4_42_desc</Cell><Cell>Gain an extra 8 percentage points of chance to hide stolen goods during a search.</Cell><Cell>Gain an extra 8 percentage points of chance to hide stolen goods during a search.</Cell></Row>
+<Row><Cell>perk_mob_s4_42_lore_desc</Cell><Cell>A tailor who knows his trade leaves room for a second lining.</Cell><Cell>A tailor who knows his trade leaves room for a second lining.</Cell></Row>
+<Row><Cell>perk_mob_s4_44_name</Cell><Cell>The Blind Corner</Cell><Cell>The Blind Corner</Cell></Row>
+<Row><Cell>perk_mob_s4_44_desc</Cell><Cell>The distance at which people notice lockpicking and pickpocketing shrinks by 10%.</Cell><Cell>The distance at which people notice lockpicking and pickpocketing shrinks by 10%.</Cell></Row>
+<Row><Cell>perk_mob_s4_44_lore_desc</Cell><Cell>There is a place beside every door where nobody thinks to look.</Cell><Cell>There is a place beside every door where nobody thinks to look.</Cell></Row>
+<Row><Cell>perk_mob_s4_46_name</Cell><Cell>The Bailiff's Nephew</Cell><Cell>The Bailiff's Nephew</Cell></Row>
+<Row><Cell>perk_mob_s4_46_desc</Cell><Cell>Gain +1 Persuasion and +1 Impression when answering for a crime.</Cell><Cell>Gain +1 Persuasion and +1 Impression when answering for a crime.</Cell></Row>
+<Row><Cell>perk_mob_s4_46_lore_desc</Cell><Cell>A well-placed uncle is worth two honest witnesses.</Cell><Cell>A well-placed uncle is worth two honest witnesses.</Cell></Row>
+<Row><Cell>perk_mob_s4_48_name</Cell><Cell>Market Day</Cell><Cell>Market Day</Cell></Row>
+<Row><Cell>perk_mob_s4_48_desc</Cell><Cell>You build up pickpocketing time 10% faster and bystanders must be 10% closer to notice.</Cell><Cell>You build up pickpocketing time 10% faster and bystanders must be 10% closer to notice.</Cell></Row>
+<Row><Cell>perk_mob_s4_48_lore_desc</Cell><Cell>The man shouting the price of onions is doing you a great favour.</Cell><Cell>The man shouting the price of onions is doing you a great favour.</Cell></Row>
+<Row><Cell>perk_mob_s4_50_name</Cell><Cell>A Thief's Tithe</Cell><Cell>A Thief's Tithe</Cell></Row>
+<Row><Cell>perk_mob_s4_50_desc</Cell><Cell>Find a few extra groschen when picking pockets or looting bodies. Stolen goods lose their mark 10% faster.</Cell><Cell>Find a few extra groschen when picking pockets or looting bodies. Stolen goods lose their mark 10% faster.</Cell></Row>
+<Row><Cell>perk_mob_s4_50_lore_desc</Cell><Cell>The last coin is usually sewn into a boot.</Cell><Cell>The last coin is usually sewn into a boot.</Cell></Row>
+<Row><Cell>perk_mob_s2_32_name</Cell><Cell>Watchman's Pace</Cell><Cell>Watchman's Pace</Cell></Row>
+<Row><Cell>perk_mob_s2_32_desc</Cell><Cell>Sprinting in combat costs 8% less Stamina.</Cell><Cell>Sprinting in combat costs 8% less Stamina.</Cell></Row>
+<Row><Cell>perk_mob_s2_32_lore_desc</Cell><Cell>You learned to run in mail the night the watch bell rang twice.</Cell><Cell>You learned to run in mail the night the watch bell rang twice.</Cell></Row>
+<Row><Cell>perk_mob_s2_34_name</Cell><Cell>Riveted Rim</Cell><Cell>Riveted Rim</Cell></Row>
+<Row><Cell>perk_mob_s2_34_desc</Cell><Cell>Your weapon and shield take 10% less wear when you block.</Cell><Cell>Your weapon and shield take 10% less wear when you block.</Cell></Row>
+<Row><Cell>perk_mob_s2_34_lore_desc</Cell><Cell>Meet the blow on the iron and spare the wood beneath.</Cell><Cell>Meet the blow on the iron and spare the wood beneath.</Cell></Row>
+<Row><Cell>perk_mob_s2_36_name</Cell><Cell>Open Order</Cell><Cell>Open Order</Cell></Row>
+<Row><Cell>perk_mob_s2_36_desc</Cell><Cell>Unless you wear very heavy armour, dodging costs 7% less Stamina.</Cell><Cell>Unless you wear very heavy armour, dodging costs 7% less Stamina.</Cell></Row>
+<Row><Cell>perk_mob_s2_36_lore_desc</Cell><Cell>A man in a linen jack has room to dance.</Cell><Cell>A man in a linen jack has room to dance.</Cell></Row>
+<Row><Cell>perk_mob_s2_38_name</Cell><Cell>Beneath the Banner</Cell><Cell>Beneath the Banner</Cell></Row>
+<Row><Cell>perk_mob_s2_38_desc</Cell><Cell>Shield blocks in combat cost 5% less Stamina.</Cell><Cell>Shield blocks in combat cost 5% less Stamina.</Cell></Row>
+<Row><Cell>perk_mob_s2_38_lore_desc</Cell><Cell>You can hold a shield all day if you let your shoulder bear the weight.</Cell><Cell>You can hold a shield all day if you let your shoulder bear the weight.</Cell></Row>
+<Row><Cell>perk_mob_s2_40_name</Cell><Cell>The Closed Sallet</Cell><Cell>The Closed Sallet</Cell></Row>
+<Row><Cell>perk_mob_s2_40_desc</Cell><Cell>With a helmet on, you take 5% less damage from blows to the head.</Cell><Cell>With a helmet on, you take 5% less damage from blows to the head.</Cell></Row>
+<Row><Cell>perk_mob_s2_40_lore_desc</Cell><Cell>The best coin you ever spent went to the man who padded your helm.</Cell><Cell>The best coin you ever spent went to the man who padded your helm.</Cell></Row>
+<Row><Cell>perk_mob_s2_42_name</Cell><Cell>Spur and Steel</Cell><Cell>Spur and Steel</Cell></Row>
+<Row><Cell>perk_mob_s2_42_desc</Cell><Cell>Melee attacks from horseback cost 5% less Stamina.</Cell><Cell>Melee attacks from horseback cost 5% less Stamina.</Cell></Row>
+<Row><Cell>perk_mob_s2_42_lore_desc</Cell><Cell>Let the horse carry the stroke and save your arm for the next man.</Cell><Cell>Let the horse carry the stroke and save your arm for the next man.</Cell></Row>
+<Row><Cell>perk_mob_s2_44_name</Cell><Cell>A Soldier's Lull</Cell><Cell>A Soldier's Lull</Cell></Row>
+<Row><Cell>perk_mob_s2_44_desc</Cell><Cell>You recover Stamina 3% faster in combat.</Cell><Cell>You recover Stamina 3% faster in combat.</Cell></Row>
+<Row><Cell>perk_mob_s2_44_lore_desc</Cell><Cell>You steal a breath in the instant two blades part.</Cell><Cell>You steal a breath in the instant two blades part.</Cell></Row>
+<Row><Cell>perk_mob_s2_46_name</Cell><Cell>The Second Intention</Cell><Cell>The Second Intention</Cell></Row>
+<Row><Cell>perk_mob_s2_46_desc</Cell><Cell>With a melee weapon in hand, your feints are harder to read.</Cell><Cell>With a melee weapon in hand, your feints are harder to read.</Cell></Row>
+<Row><Cell>perk_mob_s2_46_lore_desc</Cell><Cell>Give him a glimpse of the cut you never meant to make.</Cell><Cell>Give him a glimpse of the cut you never meant to make.</Cell></Row>
+<Row><Cell>perk_mob_s2_48_name</Cell><Cell>The Moonlit Sortie</Cell><Cell>The Moonlit Sortie</Cell></Row>
+<Row><Cell>perk_mob_s2_48_desc</Cell><Cell>At night, your weapon attacks deal 3% more damage.</Cell><Cell>At night, your weapon attacks deal 3% more damage.</Cell></Row>
+<Row><Cell>perk_mob_s2_48_lore_desc</Cell><Cell>By moonlight, a bright blade tells a foe where to look.</Cell><Cell>By moonlight, a bright blade tells a foe where to look.</Cell></Row>
+<Row><Cell>perk_mob_s2_50_name</Cell><Cell>Captain of the Host</Cell><Cell>Captain of the Host</Cell></Row>
+<Row><Cell>perk_mob_s2_50_desc</Cell><Cell>In combat you gain 2 Armour and spend 3% less Stamina blocking.</Cell><Cell>In combat you gain 2 Armour and spend 3% less Stamina blocking.</Cell></Row>
+<Row><Cell>perk_mob_s2_50_lore_desc</Cell><Cell>From the front rank you can hear every man behind you draw breath.</Cell><Cell>From the front rank you can hear every man behind you draw breath.</Cell></Row>
+<Row><Cell>perk_mob_s16_32_name</Cell><Cell>A True Temper</Cell><Cell>A True Temper</Cell></Row>
+<Row><Cell>perk_mob_s16_32_desc</Cell><Cell>Your swords wear down 10% more slowly in combat.</Cell><Cell>Your swords wear down 10% more slowly in combat.</Cell></Row>
+<Row><Cell>perk_mob_s16_32_lore_desc</Cell><Cell>Your father taught you to judge a blade by the note it sings.</Cell><Cell>Your father taught you to judge a blade by the note it sings.</Cell></Row>
+<Row><Cell>perk_mob_s16_34_name</Cell><Cell>The Winding Guard</Cell><Cell>The Winding Guard</Cell></Row>
+<Row><Cell>perk_mob_s16_34_desc</Cell><Cell>Your sword's defence is 5% higher.</Cell><Cell>Your sword's defence is 5% higher.</Cell></Row>
+<Row><Cell>perk_mob_s16_34_lore_desc</Cell><Cell>Turn your wrists a little and his blade runs harmlessly past.</Cell><Cell>Turn your wrists a little and his blade runs harmlessly past.</Cell></Row>
+<Row><Cell>perk_mob_s16_36_name</Cell><Cell>Boar's Tooth</Cell><Cell>Boar's Tooth</Cell></Row>
+<Row><Cell>perk_mob_s16_36_desc</Cell><Cell>Your hunting sword deals 6% more blunt damage.</Cell><Cell>Your hunting sword deals 6% more blunt damage.</Cell></Row>
+<Row><Cell>perk_mob_s16_36_lore_desc</Cell><Cell>Even the blunt back of a hunting sword can crack a tusk.</Cell><Cell>Even the blunt back of a hunting sword can crack a tusk.</Cell></Row>
+<Row><Cell>perk_mob_s16_38_name</Cell><Cell>The Passing Step</Cell><Cell>The Passing Step</Cell></Row>
+<Row><Cell>perk_mob_s16_38_desc</Cell><Cell>With a short sword, dodges cost 6% less Stamina, even with a shield.</Cell><Cell>With a short sword, dodges cost 6% less Stamina, even with a shield.</Cell></Row>
+<Row><Cell>perk_mob_s16_38_lore_desc</Cell><Cell>A short blade leaves room for a long step.</Cell><Cell>A short blade leaves room for a long step.</Cell></Row>
+<Row><Cell>perk_mob_s16_40_name</Cell><Cell>The Reversed Edge</Cell><Cell>The Reversed Edge</Cell></Row>
+<Row><Cell>perk_mob_s16_40_desc</Cell><Cell>Your sword cuts deal 3% more slashing damage.</Cell><Cell>Your sword cuts deal 3% more slashing damage.</Cell></Row>
+<Row><Cell>perk_mob_s16_40_lore_desc</Cell><Cell>An edge has two sides and most men watch only one.</Cell><Cell>An edge has two sides and most men watch only one.</Cell></Row>
+<Row><Cell>perk_mob_s16_42_name</Cell><Cell>The Empty Glove</Cell><Cell>The Empty Glove</Cell></Row>
+<Row><Cell>perk_mob_s16_42_desc</Cell><Cell>With a one-handed sword and your other hand empty or holding a torch, Stamina recovers 5% faster.</Cell><Cell>With a one-handed sword and your other hand empty or holding a torch, Stamina recovers 5% faster.</Cell></Row>
+<Row><Cell>perk_mob_s16_42_lore_desc</Cell><Cell>You keep your free hand loose as a fiddler's.</Cell><Cell>You keep your free hand loose as a fiddler's.</Cell></Row>
+<Row><Cell>perk_mob_s16_44_name</Cell><Cell>Thread the Mail</Cell><Cell>Thread the Mail</Cell></Row>
+<Row><Cell>perk_mob_s16_44_desc</Cell><Cell>Your sword thrusts deal 4% more piercing damage.</Cell><Cell>Your sword thrusts deal 4% more piercing damage.</Cell></Row>
+<Row><Cell>perk_mob_s16_44_lore_desc</Cell><Cell>A link of mail looks small until you have threaded a hundred needles.</Cell><Cell>A link of mail looks small until you have threaded a hundred needles.</Cell></Row>
+<Row><Cell>perk_mob_s16_46_name</Cell><Cell>A Hand on the Hilt</Cell><Cell>A Hand on the Hilt</Cell></Row>
+<Row><Cell>perk_mob_s16_46_desc</Cell><Cell>Fully charged sword attacks deal 4% more damage.</Cell><Cell>Fully charged sword attacks deal 4% more damage.</Cell></Row>
+<Row><Cell>perk_mob_s16_46_lore_desc</Cell><Cell>Wait until the weight of the blade settles into your palm.</Cell><Cell>Wait until the weight of the blade settles into your palm.</Cell></Row>
+<Row><Cell>perk_mob_s16_48_name</Cell><Cell>The Narrow Ward</Cell><Cell>The Narrow Ward</Cell></Row>
+<Row><Cell>perk_mob_s16_48_desc</Cell><Cell>With a short sword, weapon defence rises by 6% and shield blocks cost 4% less Stamina.</Cell><Cell>With a short sword, weapon defence rises by 6% and shield blocks cost 4% less Stamina.</Cell></Row>
+<Row><Cell>perk_mob_s16_48_lore_desc</Cell><Cell>A small shield beside a short blade leaves very little daylight.</Cell><Cell>A small shield beside a short blade leaves very little daylight.</Cell></Row>
+<Row><Cell>perk_mob_s16_50_name</Cell><Cell>Master of the Bind</Cell><Cell>Master of the Bind</Cell></Row>
+<Row><Cell>perk_mob_s16_50_desc</Cell><Cell>Sword combos and master strikes restore extra Stamina. Sword attacks cost 3% less Stamina.</Cell><Cell>Sword combos and master strikes restore extra Stamina. Sword attacks cost 3% less Stamina.</Cell></Row>
+<Row><Cell>perk_mob_s16_50_lore_desc</Cell><Cell>Where the swords cross, you can feel what his hands mean to do.</Cell><Cell>Where the swords cross, you can feel what his hands mean to do.</Cell></Row>
+<Row><Cell>perk_mob_s17_32_name</Cell><Cell>Iron Collar</Cell><Cell>Iron Collar</Cell></Row>
+<Row><Cell>perk_mob_s17_32_desc</Cell><Cell>Heavy weapons take 10% less wear in combat.</Cell><Cell>Heavy weapons take 10% less wear in combat.</Cell></Row>
+<Row><Cell>perk_mob_s17_32_lore_desc</Cell><Cell>An inch of iron below the head saves a whole haft of oak.</Cell><Cell>An inch of iron below the head saves a whole haft of oak.</Cell></Row>
+<Row><Cell>perk_mob_s17_34_name</Cell><Cell>Haft and Heel</Cell><Cell>Haft and Heel</Cell></Row>
+<Row><Cell>perk_mob_s17_34_desc</Cell><Cell>Heavy weapons gain 6% defence.</Cell><Cell>Heavy weapons gain 6% defence.</Cell></Row>
+<Row><Cell>perk_mob_s17_34_lore_desc</Cell><Cell>You catch the blow close to the head of your mace.</Cell><Cell>You catch the blow close to the head of your mace.</Cell></Row>
+<Row><Cell>perk_mob_s17_36_name</Cell><Cell>The Founder's Swing</Cell><Cell>The Founder's Swing</Cell></Row>
+<Row><Cell>perk_mob_s17_36_desc</Cell><Cell>Heavy weapons deal 4% more blunt damage.</Cell><Cell>Heavy weapons deal 4% more blunt damage.</Cell></Row>
+<Row><Cell>perk_mob_s17_36_lore_desc</Cell><Cell>You learned the swing from a smith who never missed the anvil.</Cell><Cell>You learned the swing from a smith who never missed the anvil.</Cell></Row>
+<Row><Cell>perk_mob_s17_38_name</Cell><Cell>The Short Haft</Cell><Cell>The Short Haft</Cell></Row>
+<Row><Cell>perk_mob_s17_38_desc</Cell><Cell>With a heavy weapon in hand, clinch attacks deal 6% more damage.</Cell><Cell>With a heavy weapon in hand, clinch attacks deal 6% more damage.</Cell></Row>
+<Row><Cell>perk_mob_s17_38_lore_desc</Cell><Cell>Slide your fist up the haft and even a crowded doorway leaves room.</Cell><Cell>Slide your fist up the haft and even a crowded doorway leaves room.</Cell></Row>
+<Row><Cell>perk_mob_s17_40_name</Cell><Cell>Bearded Edge</Cell><Cell>Bearded Edge</Cell></Row>
+<Row><Cell>perk_mob_s17_40_desc</Cell><Cell>Heavy weapons deal 5% more slashing damage.</Cell><Cell>Heavy weapons deal 5% more slashing damage.</Cell></Row>
+<Row><Cell>perk_mob_s17_40_lore_desc</Cell><Cell>An axe bites deepest when you draw its beard across the grain.</Cell><Cell>An axe bites deepest when you draw its beard across the grain.</Cell></Row>
+<Row><Cell>perk_mob_s17_42_name</Cell><Cell>Iron-Shod Guard</Cell><Cell>Iron-Shod Guard</Cell></Row>
+<Row><Cell>perk_mob_s17_42_desc</Cell><Cell>With a heavy weapon drawn, your weapon and shield take 10% less wear when you block.</Cell><Cell>With a heavy weapon drawn, your weapon and shield take 10% less wear when you block.</Cell></Row>
+<Row><Cell>perk_mob_s17_42_lore_desc</Cell><Cell>Let the iron take the nick and the wood will serve another winter.</Cell><Cell>Let the iron take the nick and the wood will serve another winter.</Cell></Row>
+<Row><Cell>perk_mob_s17_44_name</Cell><Cell>The Crow's Beak</Cell><Cell>The Crow's Beak</Cell></Row>
+<Row><Cell>perk_mob_s17_44_desc</Cell><Cell>Heavy weapons deal 6% more piercing damage.</Cell><Cell>Heavy weapons deal 6% more piercing damage.</Cell></Row>
+<Row><Cell>perk_mob_s17_44_lore_desc</Cell><Cell>The narrow beak of a hammer finds gaps a broad face passes over.</Cell><Cell>The narrow beak of a hammer finds gaps a broad face passes over.</Cell></Row>
+<Row><Cell>perk_mob_s17_46_name</Cell><Cell>The Bell Foundry</Cell><Cell>The Bell Foundry</Cell></Row>
+<Row><Cell>perk_mob_s17_46_desc</Cell><Cell>Fully charged blows with a heavy weapon deal 5% more damage.</Cell><Cell>Fully charged blows with a heavy weapon deal 5% more damage.</Cell></Row>
+<Row><Cell>perk_mob_s17_46_lore_desc</Cell><Cell>A bell worth hearing deserves a good long swing.</Cell><Cell>A bell worth hearing deserves a good long swing.</Cell></Row>
+<Row><Cell>perk_mob_s17_48_name</Cell><Cell>The Ferryman's Toll</Cell><Cell>The Ferryman's Toll</Cell></Row>
+<Row><Cell>perk_mob_s17_48_desc</Cell><Cell>With a heavy weapon, shield blocks cost 6% less Stamina and attacks cost 3% less.</Cell><Cell>With a heavy weapon, shield blocks cost 6% less Stamina and attacks cost 3% less.</Cell></Row>
+<Row><Cell>perk_mob_s17_48_lore_desc</Cell><Cell>You can feel the weight shift from shield to hammer like a boat rocking underfoot.</Cell><Cell>You can feel the weight shift from shield to hammer like a boat rocking underfoot.</Cell></Row>
+<Row><Cell>perk_mob_s17_50_name</Cell><Cell>The Abbot's Mace</Cell><Cell>The Abbot's Mace</Cell></Row>
+<Row><Cell>perk_mob_s17_50_desc</Cell><Cell>While wielding a heavy weapon, you gain 2 Armour and deal 3% more weapon damage.</Cell><Cell>While wielding a heavy weapon, you gain 2 Armour and deal 3% more weapon damage.</Cell></Row>
+<Row><Cell>perk_mob_s17_50_lore_desc</Cell><Cell>Some churchmen carry a mace and leave the finer points to the lawyers.</Cell><Cell>Some churchmen carry a mace and leave the finer points to the lawyers.</Cell></Row>
+<Row><Cell>perk_mob_s23_32_name</Cell><Cell>Bound in Ash</Cell><Cell>Bound in Ash</Cell></Row>
+<Row><Cell>perk_mob_s23_32_desc</Cell><Cell>Your polearms wear down 10% more slowly.</Cell><Cell>Your polearms wear down 10% more slowly.</Cell></Row>
+<Row><Cell>perk_mob_s23_32_lore_desc</Cell><Cell>A strip of hide round the shaft keeps a little split from growing.</Cell><Cell>A strip of hide round the shaft keeps a little split from growing.</Cell></Row>
+<Row><Cell>perk_mob_s23_34_name</Cell><Cell>Pike Ward</Cell><Cell>Pike Ward</Cell></Row>
+<Row><Cell>perk_mob_s23_34_desc</Cell><Cell>Your polearm gains 5% defence.</Cell><Cell>Your polearm gains 5% defence.</Cell></Row>
+<Row><Cell>perk_mob_s23_34_lore_desc</Cell><Cell>Set your hands well apart and a whole stave stands between you and the edge.</Cell><Cell>Set your hands well apart and a whole stave stands between you and the edge.</Cell></Row>
+<Row><Cell>perk_mob_s23_36_name</Cell><Cell>The Billman's Hook</Cell><Cell>The Billman's Hook</Cell></Row>
+<Row><Cell>perk_mob_s23_36_desc</Cell><Cell>Your polearms deal 5% more slashing damage.</Cell><Cell>Your polearms deal 5% more slashing damage.</Cell></Row>
+<Row><Cell>perk_mob_s23_36_lore_desc</Cell><Cell>You learned to wield a billhook clearing blackthorn from the fields.</Cell><Cell>You learned to wield a billhook clearing blackthorn from the fields.</Cell></Row>
+<Row><Cell>perk_mob_s23_38_name</Cell><Cell>A Pace Behind</Cell><Cell>A Pace Behind</Cell></Row>
+<Row><Cell>perk_mob_s23_38_desc</Cell><Cell>With a polearm in hand, dodges cost 6% less Stamina.</Cell><Cell>With a polearm in hand, dodges cost 6% less Stamina.</Cell></Row>
+<Row><Cell>perk_mob_s23_38_lore_desc</Cell><Cell>One small step back buys you the length of a spear.</Cell><Cell>One small step back buys you the length of a spear.</Cell></Row>
+<Row><Cell>perk_mob_s23_40_name</Cell><Cell>Butt of the Spear</Cell><Cell>Butt of the Spear</Cell></Row>
+<Row><Cell>perk_mob_s23_40_desc</Cell><Cell>Your polearms deal 5% more blunt damage.</Cell><Cell>Your polearms deal 5% more blunt damage.</Cell></Row>
+<Row><Cell>perk_mob_s23_40_lore_desc</Cell><Cell>Both ends of a stout ash pole can put a man on his back.</Cell><Cell>Both ends of a stout ash pole can put a man on his back.</Cell></Row>
+<Row><Cell>perk_mob_s23_42_name</Cell><Cell>The Pike Hedge</Cell><Cell>The Pike Hedge</Cell></Row>
+<Row><Cell>perk_mob_s23_42_desc</Cell><Cell>Your polearm takes 12% less wear from blocking.</Cell><Cell>Your polearm takes 12% less wear from blocking.</Cell></Row>
+<Row><Cell>perk_mob_s23_42_lore_desc</Cell><Cell>Turn the shaft after each blow and let fresh wood take the next.</Cell><Cell>Turn the shaft after each blow and let fresh wood take the next.</Cell></Row>
+<Row><Cell>perk_mob_s23_44_name</Cell><Cell>Needle of War</Cell><Cell>Needle of War</Cell></Row>
+<Row><Cell>perk_mob_s23_44_desc</Cell><Cell>Your polearms deal 4% more piercing damage.</Cell><Cell>Your polearms deal 4% more piercing damage.</Cell></Row>
+<Row><Cell>perk_mob_s23_44_lore_desc</Cell><Cell>You can put a spearhead through a ring hung from a branch.</Cell><Cell>You can put a spearhead through a ring hung from a branch.</Cell></Row>
+<Row><Cell>perk_mob_s23_46_name</Cell><Cell>The Long Wind</Cell><Cell>The Long Wind</Cell></Row>
+<Row><Cell>perk_mob_s23_46_desc</Cell><Cell>With a polearm drawn, sprinting costs 7% less Stamina and Stamina recovers 2% faster.</Cell><Cell>With a polearm drawn, sprinting costs 7% less Stamina and Stamina recovers 2% faster.</Cell></Row>
+<Row><Cell>perk_mob_s23_46_lore_desc</Cell><Cell>On a long march you learn to carry the pike in time with your stride.</Cell><Cell>On a long march you learn to carry the pike in time with your stride.</Cell></Row>
+<Row><Cell>perk_mob_s23_48_name</Cell><Cell>Set Against the Charge</Cell><Cell>Set Against the Charge</Cell></Row>
+<Row><Cell>perk_mob_s23_48_desc</Cell><Cell>Polearms gain 3% defence and deal 5% more damage on fully charged attacks.</Cell><Cell>Polearms gain 3% defence and deal 5% more damage on fully charged attacks.</Cell></Row>
+<Row><Cell>perk_mob_s23_48_lore_desc</Cell><Cell>You plant your back foot as firmly as a gatepost.</Cell><Cell>You plant your back foot as firmly as a gatepost.</Cell></Row>
+<Row><Cell>perk_mob_s23_50_name</Cell><Cell>The Reaper's Measure</Cell><Cell>The Reaper's Measure</Cell></Row>
+<Row><Cell>perk_mob_s23_50_desc</Cell><Cell>Polearm combos restore extra Stamina. Attacks with a polearm cost 4% less Stamina.</Cell><Cell>Polearm combos restore extra Stamina. Attacks with a polearm cost 4% less Stamina.</Cell></Row>
+<Row><Cell>perk_mob_s23_50_lore_desc</Cell><Cell>You learned the rhythm in a field of rye, one sweep after another.</Cell><Cell>You learned the rhythm in a field of rye, one sweep after another.</Cell></Row>
+<Row><Cell>perk_mob_s24_32_name</Cell><Cell>The Weaver's Slip</Cell><Cell>The Weaver's Slip</Cell></Row>
+<Row><Cell>perk_mob_s24_32_desc</Cell><Cell>When fighting unarmed, dodges cost 6% less Stamina.</Cell><Cell>When fighting unarmed, dodges cost 6% less Stamina.</Cell></Row>
+<Row><Cell>perk_mob_s24_32_lore_desc</Cell><Cell>You slip past his fist like a shuttle through the warp.</Cell><Cell>You slip past his fist like a shuttle through the warp.</Cell></Row>
+<Row><Cell>perk_mob_s24_34_name</Cell><Cell>Crook of the Elbow</Cell><Cell>Crook of the Elbow</Cell></Row>
+<Row><Cell>perk_mob_s24_34_desc</Cell><Cell>When fighting unarmed, your Strength gives you a greater advantage in the clinch.</Cell><Cell>When fighting unarmed, your Strength gives you a greater advantage in the clinch.</Cell></Row>
+<Row><Cell>perk_mob_s24_34_lore_desc</Cell><Cell>Get the crook of your elbow under his and the rest comes easily.</Cell><Cell>Get the crook of your elbow under his and the rest comes easily.</Cell></Row>
+<Row><Cell>perk_mob_s24_36_name</Cell><Cell>Oak Knuckles</Cell><Cell>Oak Knuckles</Cell></Row>
+<Row><Cell>perk_mob_s24_36_desc</Cell><Cell>Your unarmed strikes deal 3% more damage.</Cell><Cell>Your unarmed strikes deal 3% more damage.</Cell></Row>
+<Row><Cell>perk_mob_s24_36_lore_desc</Cell><Cell>Years at the forge have left their mark on your hands.</Cell><Cell>Years at the forge have left their mark on your hands.</Cell></Row>
+<Row><Cell>perk_mob_s24_38_name</Cell><Cell>The Mill Wheel</Cell><Cell>The Mill Wheel</Cell></Row>
+<Row><Cell>perk_mob_s24_38_desc</Cell><Cell>Your Stamina recovers 4% faster while fighting unarmed.</Cell><Cell>Your Stamina recovers 4% faster while fighting unarmed.</Cell></Row>
+<Row><Cell>perk_mob_s24_38_lore_desc</Cell><Cell>You breathe out with each punch and in as your fist comes home.</Cell><Cell>You breathe out with each punch and in as your fist comes home.</Cell></Row>
+<Row><Cell>perk_mob_s24_40_name</Cell><Cell>The Bear's Embrace</Cell><Cell>The Bear's Embrace</Cell></Row>
+<Row><Cell>perk_mob_s24_40_desc</Cell><Cell>Your clinch attacks deal 6% more damage while unarmed.</Cell><Cell>Your clinch attacks deal 6% more damage while unarmed.</Cell></Row>
+<Row><Cell>perk_mob_s24_40_lore_desc</Cell><Cell>With his coat bunched in your fist, you have him just where you want him.</Cell><Cell>With his coat bunched in your fist, you have him just where you want him.</Cell></Row>
+<Row><Cell>perk_mob_s24_42_name</Cell><Cell>The Covered Chin</Cell><Cell>The Covered Chin</Cell></Row>
+<Row><Cell>perk_mob_s24_42_desc</Cell><Cell>While fighting unarmed, you take 6% less damage from blows to the head.</Cell><Cell>While fighting unarmed, you take 6% less damage from blows to the head.</Cell></Row>
+<Row><Cell>perk_mob_s24_42_lore_desc</Cell><Cell>Keep your chin behind your shoulder and your teeth may see old age.</Cell><Cell>Keep your chin behind your shoulder and your teeth may see old age.</Cell></Row>
+<Row><Cell>perk_mob_s24_44_name</Cell><Cell>The Empty Scabbard</Cell><Cell>The Empty Scabbard</Cell></Row>
+<Row><Cell>perk_mob_s24_44_desc</Cell><Cell>When you face an armed foe barehanded, your unarmed strikes deal 6% more damage.</Cell><Cell>When you face an armed foe barehanded, your unarmed strikes deal 6% more damage.</Cell></Row>
+<Row><Cell>perk_mob_s24_44_lore_desc</Cell><Cell>The closer you stand to a swordsman, the less use he has for a sword.</Cell><Cell>The closer you stand to a swordsman, the less use he has for a sword.</Cell></Row>
+<Row><Cell>perk_mob_s24_46_name</Cell><Cell>Fists of the Bailiff</Cell><Cell>Fists of the Bailiff</Cell></Row>
+<Row><Cell>perk_mob_s24_46_desc</Cell><Cell>Unarmed combos and master strikes restore extra Stamina.</Cell><Cell>Unarmed combos and master strikes restore extra Stamina.</Cell></Row>
+<Row><Cell>perk_mob_s24_46_lore_desc</Cell><Cell>You learned to end a flurry with both feet under you.</Cell><Cell>You learned to end a flurry with both feet under you.</Cell></Row>
+<Row><Cell>perk_mob_s24_48_name</Cell><Cell>The Wrestler's Bridge</Cell><Cell>The Wrestler's Bridge</Cell></Row>
+<Row><Cell>perk_mob_s24_48_desc</Cell><Cell>While unarmed, your Strength counts for more in a clinch and clinch attacks deal 4% more damage.</Cell><Cell>While unarmed, your Strength counts for more in a clinch and clinch attacks deal 4% more damage.</Cell></Row>
+<Row><Cell>perk_mob_s24_48_lore_desc</Cell><Cell>Raise your hips at the right moment and a big man feels light as a boy.</Cell><Cell>Raise your hips at the right moment and a big man feels light as a boy.</Cell></Row>
+<Row><Cell>perk_mob_s24_50_name</Cell><Cell>King of the Ring</Cell><Cell>King of the Ring</Cell></Row>
+<Row><Cell>perk_mob_s24_50_desc</Cell><Cell>Your unarmed attacks deal 4% more damage and unarmed blocks cost 5% less Stamina.</Cell><Cell>Your unarmed attacks deal 4% more damage and unarmed blocks cost 5% less Stamina.</Cell></Row>
+<Row><Cell>perk_mob_s24_50_lore_desc</Cell><Cell>When the crowd falls silent, you can hear the groschen changing hands.</Cell><Cell>When the crowd falls silent, you can hear the groschen changing hands.</Cell></Row>
+<Row><Cell>perk_mob_s19_32_name</Cell><Cell>Bowyer's Wax</Cell><Cell>Bowyer's Wax</Cell></Row>
+<Row><Cell>perk_mob_s19_32_desc</Cell><Cell>Your arrows and bolts fly 3% faster.</Cell><Cell>Your arrows and bolts fly 3% faster.</Cell></Row>
+<Row><Cell>perk_mob_s19_32_lore_desc</Cell><Cell>The last thing an arrow feels is the kiss of the string.</Cell><Cell>The last thing an arrow feels is the kiss of the string.</Cell></Row>
+<Row><Cell>perk_mob_s19_34_name</Cell><Cell>The Quiet Draw</Cell><Cell>The Quiet Draw</Cell></Row>
+<Row><Cell>perk_mob_s19_34_desc</Cell><Cell>While crouching, aiming a ranged weapon drains Stamina 8% more slowly.</Cell><Cell>While crouching, aiming a ranged weapon drains Stamina 8% more slowly.</Cell></Row>
+<Row><Cell>perk_mob_s19_34_lore_desc</Cell><Cell>Rest an elbow on your knee and let the quarry take its time.</Cell><Cell>Rest an elbow on your knee and let the quarry take its time.</Cell></Row>
+<Row><Cell>perk_mob_s19_36_name</Cell><Cell>Roving Marksman</Cell><Cell>Roving Marksman</Cell></Row>
+<Row><Cell>perk_mob_s19_36_desc</Cell><Cell>In the forest, ranged attacks deal 3% more damage.</Cell><Cell>In the forest, ranged attacks deal 3% more damage.</Cell></Row>
+<Row><Cell>perk_mob_s19_36_lore_desc</Cell><Cell>Once the cart ruts end, you read the lay of the land by eye.</Cell><Cell>Once the cart ruts end, you read the lay of the land by eye.</Cell></Row>
+<Row><Cell>perk_mob_s19_38_name</Cell><Cell>At Full Draw</Cell><Cell>At Full Draw</Cell></Row>
+<Row><Cell>perk_mob_s19_38_desc</Cell><Cell>Aiming a ranged weapon drains Stamina 5% more slowly.</Cell><Cell>Aiming a ranged weapon drains Stamina 5% more slowly.</Cell></Row>
+<Row><Cell>perk_mob_s19_38_lore_desc</Cell><Cell>Draw with your back and your arms will last until vespers.</Cell><Cell>Draw with your back and your arms will last until vespers.</Cell></Row>
+<Row><Cell>perk_mob_s19_40_name</Cell><Cell>The Huntsman's Seat</Cell><Cell>The Huntsman's Seat</Cell></Row>
+<Row><Cell>perk_mob_s19_40_desc</Cell><Cell>Your shots from horseback deal 4% more damage.</Cell><Cell>Your shots from horseback deal 4% more damage.</Cell></Row>
+<Row><Cell>perk_mob_s19_40_lore_desc</Cell><Cell>You can loose a shaft in the quiet beat between two hoof falls.</Cell><Cell>You can loose a shaft in the quiet beat between two hoof falls.</Cell></Row>
+<Row><Cell>perk_mob_s19_42_name</Cell><Cell>Mark the Breast</Cell><Cell>Mark the Breast</Cell></Row>
+<Row><Cell>perk_mob_s19_42_desc</Cell><Cell>Shots to the chest deal 4% more damage, even from behind.</Cell><Cell>Shots to the chest deal 4% more damage, even from behind.</Cell></Row>
+<Row><Cell>perk_mob_s19_42_lore_desc</Cell><Cell>Aim where a man would put his hand to swear an oath.</Cell><Cell>Aim where a man would put his hand to swear an oath.</Cell></Row>
+<Row><Cell>perk_mob_s19_44_name</Cell><Cell>Owl's Vigil</Cell><Cell>Owl's Vigil</Cell></Row>
+<Row><Cell>perk_mob_s19_44_desc</Cell><Cell>At night, aiming drains Stamina 6% more slowly and shots deal 2% more damage.</Cell><Cell>At night, aiming drains Stamina 6% more slowly and shots deal 2% more damage.</Cell></Row>
+<Row><Cell>perk_mob_s19_44_lore_desc</Cell><Cell>You have learned which shadows breathe.</Cell><Cell>You have learned which shadows breathe.</Cell></Row>
+<Row><Cell>perk_mob_s19_46_name</Cell><Cell>The Kneeling Volley</Cell><Cell>The Kneeling Volley</Cell></Row>
+<Row><Cell>perk_mob_s19_46_desc</Cell><Cell>When you crouch outdoors, your ranged attacks deal 4% more damage.</Cell><Cell>When you crouch outdoors, your ranged attacks deal 4% more damage.</Cell></Row>
+<Row><Cell>perk_mob_s19_46_lore_desc</Cell><Cell>A low hedge makes a fine battlement for a kneeling archer.</Cell><Cell>A low hedge makes a fine battlement for a kneeling archer.</Cell></Row>
+<Row><Cell>perk_mob_s19_48_name</Cell><Cell>The Galloping Draw</Cell><Cell>The Galloping Draw</Cell></Row>
+<Row><Cell>perk_mob_s19_48_desc</Cell><Cell>On horseback, arrows and bolts fly 4% faster and aiming drains Stamina 6% more slowly.</Cell><Cell>On horseback, arrows and bolts fly 4% faster and aiming drains Stamina 6% more slowly.</Cell></Row>
+<Row><Cell>perk_mob_s19_48_lore_desc</Cell><Cell>You let the rise of the saddle help you draw.</Cell><Cell>You let the rise of the saddle help you draw.</Cell></Row>
+<Row><Cell>perk_mob_s19_50_name</Cell><Cell>Master of the Butts</Cell><Cell>Master of the Butts</Cell></Row>
+<Row><Cell>perk_mob_s19_50_desc</Cell><Cell>Your ranged attacks deal 3% more damage. Arrows and bolts fly 2% faster.</Cell><Cell>Your ranged attacks deal 3% more damage. Arrows and bolts fly 2% faster.</Cell></Row>
+<Row><Cell>perk_mob_s19_50_lore_desc</Cell><Cell>The straw at the centre of the target wears out first.</Cell><Cell>The straw at the centre of the target wears out first.</Cell></Row>
+</Table>

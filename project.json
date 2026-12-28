@@ -1,0 +1,157 @@
+{
+  "id": "masters",
+  "version": "1.0.0-beta.1",
+  "payloadVersion": "1.0.0",
+  "mods": "Mods",
+  "platform": "proton",
+  "settings": {
+    "m": [
+      true,
+      null,
+      "Enable the Main Level tree."
+    ],
+    "a0": [
+      true,
+      null,
+      "Enable the Strength tree."
+    ],
+    "a1": [
+      true,
+      null,
+      "Enable the Agility tree."
+    ],
+    "a2": [
+      true,
+      null,
+      "Enable the Vitality tree."
+    ],
+    "a3": [
+      true,
+      null,
+      "Enable the Speech tree."
+    ],
+    "s6": [
+      true,
+      null,
+      "Enable the Alchemy tree."
+    ],
+    "s8": [
+      true,
+      null,
+      "Enable the Craftsmanship tree."
+    ],
+    "s13": [
+      true,
+      null,
+      "Enable the Drinking tree."
+    ],
+    "s1": [
+      true,
+      null,
+      "Enable the Horsemanship tree."
+    ],
+    "s34": [
+      true,
+      null,
+      "Enable the Houndmaster tree."
+    ],
+    "s26": [
+      true,
+      null,
+      "Enable the Scholarship tree."
+    ],
+    "s0": [
+      true,
+      null,
+      "Enable the Stealth tree."
+    ],
+    "s14": [
+      true,
+      null,
+      "Enable the Survival tree."
+    ],
+    "s4": [
+      true,
+      null,
+      "Enable the Thievery tree."
+    ],
+    "s2": [
+      true,
+      null,
+      "Enable the Warfare tree."
+    ],
+    "s16": [
+      true,
+      null,
+      "Enable the Swordsmanship tree."
+    ],
+    "s17": [
+      true,
+      null,
+      "Enable the Heavy Weapons tree."
+    ],
+    "s23": [
+      true,
+      null,
+      "Enable the Polearms tree."
+    ],
+    "s24": [
+      true,
+      null,
+      "Enable the Unarmed tree."
+    ],
+    "s19": [
+      true,
+      null,
+      "Enable the Marksmanship tree."
+    ],
+    "lastLevel": [
+      50,
+      [
+        32,
+        50
+      ],
+      "Highest included unlock level. Odd values round down to an even level. Keep one tree enabled."
+    ]
+  },
+  "identity": "mod.manifest",
+  "game": "Kingdom Come Deliverance II",
+  "title": "Masters of Bohemia",
+  "repo": "Kingdom-Come-Deliverance-II-Masters-of-Bohemia",
+  "slug": "Masters-of-Bohemia",
+  "app": "1771300",
+  "folder": "mastersofbohemia",
+  "process": [
+    "KingdomCome.exe"
+  ],
+  "folders": [
+    "Kingdom Come Deliverance II",
+    "Kingdom Come Deliverance 2"
+  ],
+  "markers": [
+    "Bin/Win64MasterMasterSteamPGO/KingdomCome.exe",
+    "Data/Tables.pak",
+    "Data/Scripts.pak"
+  ],
+  "topics": [
+    "kingdom-come-deliverance-ii",
+    "game-mod",
+    "modding",
+    "rpg",
+    "kcd2",
+    "xml",
+    "perks"
+  ],
+  "build": "1.4 • English",
+  "description": "Kingdom Come Deliverance II | Masters of Bohemia | Unlock 200 selectable perks across 20 progression trees, every two levels from 32 through 50, with icons, effects and lore.",
+  "features": "Unlock 200 selectable perks across 20 progression trees, every two levels from 32 through 50, with icons, effects and lore.",
+  "dependency": "[Skillcap50 v3](https://www.nexusmods.com/kingdomcomedeliverance2/mods/3578) must be installed separately. The installer checks its manifest.",
+  "first": "Open Strength and look for Porter’s Shoulders at level 32. It grants 15 pounds of capacity. The guide lists all 200 options. Save perk points in advance.",
+  "conflict": "If using mod_order.txt, put mastersofbohemia after skill. Other cap or perk overhauls may interfere.",
+  "coop": "Single-player game.",
+  "saves": "Use a copy of an existing save. Keep learned perks enabled for its lifetime.",
+  "limits": "No extra points are granted. The cap mod sets a maximum of 22 points. Stock icons may repeat.",
+  "plan": "Verify level gates, actual effects and persistence after reloading.",
+  "change": "Unlock 200 selectable perks across 20 progression trees, every two levels from 32 through 50, with icons, effects and lore.",
+  "unique": "<modid>mastersofbohemia</modid>"
+}

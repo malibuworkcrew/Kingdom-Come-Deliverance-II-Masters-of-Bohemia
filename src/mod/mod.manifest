@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<kcd_mod>
+	<info>
+		<name>Masters of Bohemia</name>
+		<modid>mastersofbohemia</modid>
+		<description>200 selectable perks for levels 32 to 50. Requires a raised skill and stat cap. English text.</description>
+		<author>Codex</author>
+		<version>1.0.0</version>
+	</info>
+</kcd_mod>

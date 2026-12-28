@@ -1,0 +1,13 @@
+{
+  "assets/Perk-Guide.html": "53cbe0dbc571ccf3c4d491fe53d04d577c3c7f256bc7b755abdc25f34c3d95ec",
+  "config/settings.json": "e008c5ae473f9dd5cfd7eaab6819640c1669cadc4efeddba695694b95cf5b7e0",
+  "scripts/manage.py": "8b02b7cb842a0cfd25b6944d2f3f4d085328f114aa4e3d064acc247c2ea23e27",
+  "scripts/manifest.py": "809394c6a78128df77f65f7cfcc98cde0b8309827c10f0643bd1fad5d367476a",
+  "scripts/pack.py": "1983beae8f9e9286858195113f2a6315b2ee669aad37ed9f56e9ab321788331c",
+  "scripts/start.ps1": "56c8dd7cbd0b395d99b1711a496020aea9d7ef74838c7a49fc1ad5f4e2fea203",
+  "src/mod/Data/mastersofbohemia.pakdir/Libs/Tables/rpg/buff__mastersofbohemia.xml": "b9bc88fa577406d6a06a5ce2a692eb388fb000e5816605bae3bfa283a8e52db3",
+  "src/mod/Data/mastersofbohemia.pakdir/Libs/Tables/rpg/perk__mastersofbohemia.xml": "d5fcf1c76fe5e3b66d2840125b386c7c526ee091c2a510457ea2e1b76f579d3d",
+  "src/mod/Data/mastersofbohemia.pakdir/Libs/Tables/rpg/perk_buff__mastersofbohemia.xml": "c50e3c57b220cc3834899e095ec0838a2db84406c7388f9284763dff71575491",
+  "src/mod/Localization/English_xml.pakdir/text__mastersofbohemia.xml": "9656170a54bcd3b88eb4941f1195e85659389cc312a5ff4078323a654172ec58",
+  "src/mod/mod.manifest": "c91f00765a265a53f1f7086034a16f8bf387fb0acdda9d007f372fafe5c8c72f"
+}
